@@ -1,0 +1,1844 @@
+[
+  {
+    "id": "online-degrees-offered",
+    "input": "What online degrees does Aldermoor Education offer across undergraduate, postgraduate, and doctoral levels?",
+    "expectedOutput": "Aldermoor Education offers online and blended degrees at three levels through eight UK partner universities. At undergraduate level there are top-up degrees from Edinburgh Napier University (BSc Nursing Top-up, BSc Computing Top-up, BA Business Management Top-up, BA Marketing Management Top-up and BA Business Enterprise Top-up) and from the University of Derby (BA Accounting & Finance Top-up), plus full University of Derby degrees in BSc Psychology (Hons) and BSc (Hons) Forensic Psychology. At postgraduate level there are MBAs (the University of Hull Global Online MBA, the Edinburgh Napier AACSB Online MBA with 12 specialisations, the Global Hybrid MBA Saudi Arabia, and the University of Northampton Executive MBA and Executive MBA Top-up), a wide range of MSc and Masters degrees (for example Artificial Intelligence, Data Science, Data Engineering, Digital Transformation, Engineering Management, Construction Project Management, Healthcare Leadership, Public Health, Psychology, Supply Chain Management & Logistics, HRM, Marketing, Finance and Risk Management), LLM law degrees from King's College London, the University of Dundee Masters in Education with six specialisations, Infection Control & Prevention PG Cert, PG Dip and MSc, and the University of Nottingham PGCE (International). At doctoral level there is the Doctor of Business Administration (DBA) with the University of Northampton. A new version of the DBA is coming soon, so its fees and intakes are still to be confirmed. The doctorate listing also mentions a Doctorate in Social Sciences (HR Doctorate), but the pages give no details on it.",
+    "facts": [
+      "Undergraduate includes all of: BSc Nursing Top-up, BSc Computing Top-up, BA Business Management Top-up, BA Marketing Management Top-up, BA Business Enterprise Top-up, BA Accounting & Finance Top-up, BSc Psychology (Hons), BSc (Hons) Forensic Psychology",
+      "Postgraduate MBAs include all of: Global Online MBA (University of Hull), AACSB Online MBA (Edinburgh Napier University), Global Hybrid MBA Saudi Arabia, Executive MBA (University of Northampton)",
+      "Postgraduate also includes MSc/Masters degrees, LLM law degrees, the Masters in Education and the PGCE",
+      "At doctoral level it offers the Doctor of Business Administration (DBA) with the University of Northampton"
+    ],
+    "sources": [
+      "company/about.md",
+      "courses/nursing-bsc-online.md",
+      "courses/computing-bsc-online.md",
+      "courses/business-management-ba-top-up.md",
+      "courses/marketing-management-ba-top-up.md",
+      "courses/business-enterprise-ba-top-up.md",
+      "courses/accounting-finance-ba-top-up.md",
+      "courses/psychology-bsc-online.md",
+      "courses/forensic-psychology-bsc-online.md",
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md",
+      "courses/masters-education-online.md",
+      "courses/pgce-postgraduate-certificate-in-education.md",
+      "courses/corporate-commercial-law-masters-llm.md",
+      "courses/financial-commercial-law-masters-llm.md",
+      "courses/infection-control-masters-online.md",
+      "courses/dba-doctor-of-business-administration.md",
+      "courses/doctorate-of-social-science-online.md"
+    ]
+  },
+  {
+    "id": "mba-programmes-offered",
+    "input": "Which online MBA programmes are available through Aldermoor Education and their UK partner universities?",
+    "expectedOutput": "Aldermoor Education offers several MBA programmes through UK partner universities. The Global Online MBA is delivered with the University of Hull and is accredited by AACSB and AMBA, with CMI membership on graduation. The AACSB Online MBA is delivered with Edinburgh Napier University with 12 specialisation options including Finance, Marketing, HR, Healthcare Management, and Business Analytics. The Executive MBA is an 18-month programme with the University of Northampton that includes optional UAE workshops. The Global Hybrid MBA Saudi Arabia is delivered with Edinburgh Napier University and combines live online lectures with optional in-person workshops in Riyadh and Jeddah. There is also the Executive MBA (Top-up) with the University of Northampton, a 9-month programme that upgrades a postgraduate diploma in business or management to an MBA.",
+    "facts": [
+      "Includes all of: Global Online MBA (University of Hull), AACSB Online MBA (Edinburgh Napier University), Executive MBA (University of Northampton), Global Hybrid MBA Saudi Arabia (Edinburgh Napier University), Executive MBA (Top-up) (University of Northampton)",
+      "The Global Online MBA is accredited by AACSB and AMBA and includes CMI membership",
+      "The AACSB Online MBA offers 12 specialisations",
+      "The Executive MBA takes 18 months and has optional workshops in the UAE"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/executive-mba.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "global-online-mba-fees",
+    "input": "What are the tuition fees for the Global Online MBA delivered with the University of Hull?",
+    "expectedOutput": "The Global Online MBA with the University of Hull has a course fee of GBP 14,500. This can be paid in monthly instalments of GBP 810. VAT may apply depending on the applicant's location. Fees are determined by where applicants are currently working and residing.",
+    "facts": [
+      "The course fee is GBP 14,500",
+      "It can be paid monthly at GBP 810",
+      "VAT may be added if applicable",
+      "Fees are determined by where the applicant is currently working and residing"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "aacsb-online-mba-requirements",
+    "input": "What are the entry requirements for the AACSB Online MBA delivered with Edinburgh Napier University?",
+    "expectedOutput": "The entry requirements for the AACSB Online MBA with Edinburgh Napier University include a Bachelor (Honours) Degree at 2:2 or above, plus 2 years of work experience. Applicants with lesser qualifications may be considered if they have sufficient relevant work experience within the industry. For English language requirements, if English is not your first language, you may need to undertake an approved English language test. Available options can be discussed with your personal academic consultant.",
+    "facts": [
+      "Entry needs a Bachelor (Honours) Degree at 2:2 or above",
+      "Entry needs 2 years of work experience",
+      "Lesser qualifications may be considered with sufficient relevant work experience in the industry",
+      "Applicants whose first language is not English may need an approved English language test"
+    ],
+    "sources": [
+      "courses/online-mba-edinburgh-napier.md"
+    ]
+  },
+  {
+    "id": "online-msc-construction-project-management-delivery",
+    "input": "Is the Online MSc in Construction Project Management delivered fully online through Aldermoor Education?",
+    "expectedOutput": "Mostly, but not entirely. The Online Masters in Construction Project Management is an Edinburgh Napier University MSc taught online over 21-33 months, with tuition of GBP 9,300 (GBP 395 a month). It is accredited by the Institution of Civil Engineers (ICE) and the Royal Institution of Chartered Surveyors (RICS). However, three modules (Project Risk Management, Project Appraisal & Finance, and Production Management) have formal moderated end-of-trimester exams. You arrange to sit these in the country where you are based and pay any costs involved; UK-based students sit them at Edinburgh Napier University. Other assessment is by report writing, case-study assignments, time-constrained assessments and a research dissertation.",
+    "facts": [
+      "The programme is from Edinburgh Napier University",
+      "It takes 21-33 months",
+      "Three modules (Project Risk Management, Project Appraisal & Finance, Production Management) have formal moderated exams",
+      "Students sit the exams in the country where they are based and pay any costs"
+    ],
+    "sources": [
+      "courses/construction-project-management-masters-online.md"
+    ]
+  },
+  {
+    "id": "dbadoctorate-offered",
+    "input": "Does Aldermoor Education offer the Doctor of Business Administration (DBA) degree?",
+    "expectedOutput": "Yes. Aldermoor Education offers the Doctor of Business Administration (DBA) with the University of Northampton. It is a professional business doctorate on par with a PhD, aimed at senior professionals, and graduates are conferred the title 'Doctor'. It takes 48 months (4 years), including a focused 2-year dissertation writing period, and includes 6 weekend workshops in the UAE in the first two years, each held over a three-day weekend and taught by fly-in Northampton professors. Entry needs a business-related Masters degree completed within the last ten years, at least five years of work experience with some at senior level, a current leadership or management role, and an interview. The DBA is being revamped, so tuition, intakes and deadlines for the new programme are still to be confirmed.",
+    "facts": [
+      "The DBA is offered with the University of Northampton",
+      "It takes 48 months (4 years)",
+      "It includes 6 weekend workshops in the UAE during the first two years",
+      "Tuition and intakes for the new DBA are still to be confirmed (TBC)"
+    ],
+    "sources": [
+      "courses/dba-doctor-of-business-administration.md",
+      "courses/doctorate-of-social-science-online.md"
+    ]
+  },
+  {
+    "id": "pgce-nottingham-details",
+    "input": "What does the PGCE Postgraduate Certificate in Education from the University of Nottingham involve?",
+    "expectedOutput": "The University of Nottingham PGCE (International) is a 12-month Level 7 academic qualification for teachers and educators. It comprises three 20-credit core modules: Educational Aims and Values in International Contexts, Understanding Learning and Teaching in International Contexts, and Inquiring into Educational Practice in International Contexts. The programme includes one mandatory face-to-face workshop in the UAE (taught by fly-in Nottingham professors) and two mandatory online workshops. Each module is assessed by coursework and a 4,000-word assignment or equivalent, with no exams. The course requires approximately 14 hours of study per week. Tuition is AED 29,900, or AED 2,580 a month. Note that this is an academic qualification and does not confer UK Qualified Teacher Status (QTS).",
+    "facts": [
+      "It is a 12-month, Level 7 PGCE (International) from the University of Nottingham",
+      "It has three 20-credit core modules, each assessed by coursework and a 4,000-word assignment or equivalent",
+      "It includes one mandatory face-to-face workshop in the UAE and two mandatory online workshops",
+      "Tuition is AED 29,900"
+    ],
+    "sources": [
+      "courses/pgce-postgraduate-certificate-in-education.md"
+    ]
+  },
+  {
+    "id": "online-bsc-nursing-topup",
+    "input": "What does the Online BSc Nursing Top-up with Edinburgh Napier University involve?",
+    "expectedOutput": "The Online BSc in Nursing Top-up with Edinburgh Napier University is only open to Registered Nurses who hold a nursing diploma or certificate and want to top it up to a full bachelor's degree in nursing. Entry needs a nursing diploma equivalent to FHEQ Level 5, current registration with a recognised nursing regulatory body, and at least 2 years of experience as a Registered Nurse. It is 100% online and takes 12-24 months, and you can study one or two modules each trimester. Depending on prior qualifications, nurses complete five or six 20-credit modules covering law and ethics in nursing practice, older people's health, chronic disease management, research, healthy lives and leadership in healthcare. There are no exams; all modules are graded on assignments. Tuition is GBP 6,100, or GBP 340 a month. Edinburgh Napier University is WES approved, which is relevant for immigration to Canada and the USA.",
+    "facts": [
+      "It is only open to Registered Nurses who hold a nursing diploma or certificate",
+      "It is 100% online and takes 12-24 months",
+      "There are no exams; all modules are graded on assignments",
+      "Tuition is GBP 6,100 (GBP 340 per month)"
+    ],
+    "sources": [
+      "courses/nursing-bsc-online.md"
+    ]
+  },
+  {
+    "id": "monthly-instalment-plans",
+    "input": "Does Aldermoor Education offer monthly tuition instalment plans for online degree programs?",
+    "expectedOutput": "Yes, Aldermoor Education offers monthly tuition instalment plans for their online degree programmes. For example, the Global Online MBA (Hull) can be paid at GBP 810 per month, the AACSB Online MBA (Edinburgh Napier) at GBP 510 per month (GBP 365 for Africa & Emerging Market applicants), the Executive MBA at USD 710 per month, and the MSc in Artificial Intelligence at GBP 500 per month. Monthly instalments are calculated based on the total course fee minus any applicable Aldermoor Grants or early bird discounts.",
+    "facts": [
+      "The Global Online MBA (Hull) can be paid at GBP 810 per month",
+      "The AACSB Online MBA (Edinburgh Napier) can be paid at GBP 510 per month",
+      "The Executive MBA can be paid at USD 710 per month",
+      "The MSc in Artificial Intelligence can be paid at GBP 500 per month"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/executive-mba.md",
+      "courses/artificial-intelligence-masters-online.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "english-language-requirements",
+    "input": "Do online MBA and MSc programmes through Aldermoor Education require English language qualifications?",
+    "expectedOutput": "Yes, if English is not your first language, you typically need to demonstrate English proficiency to enrol in MBA and MSc programmes through Aldermoor Education. Common requirements include IELTS 6.0-6.5 (with minimum scores in each component). For example, the Global Online MBA requires IELTS 6.5 (minimum 6.0 in each skill), while some MSc programmes require IELTS 6.0 (minimum 5.5 in each skill). Alternative English language tests and options may be available, which can be discussed with a Aldermoor Academic Consultant.",
+    "facts": [
+      "The Global Online MBA needs IELTS 6.5 with a minimum of 6.0 in each skill if English is not the first language",
+      "Some MSc programmes, such as the Hull MSc in Artificial Intelligence, need IELTS 6.0 with a minimum of 5.5 in each skill",
+      "Other English test options can be discussed with an Aldermoor Academic Consultant"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/artificial-intelligence-masters-online.md",
+      "courses/healthcare-leadership-masters-online.md",
+      "courses/online-mba-edinburgh-napier.md"
+    ]
+  },
+  {
+    "id": "degree-accreditations-aacsb",
+    "input": "Which Aldermoor Education online degrees are accredited by AACSB?",
+    "expectedOutput": "The pages describe these programmes as AACSB accredited. From the University of Hull: the Global Online MBA (also AMBA accredited, with CMI membership), the Online MSc in Digital Transformation, and the Online MSc in Supply Chain Management & Logistics. From Edinburgh Napier University: the AACSB Online MBA and its 12 specialisations (Banking, Events Management, Finance, Healthcare Management, Human Resources, Information Systems Strategy & Governance, Leadership & Innovation, Marketing, Logistics & Supply Chain Management, Project Management, Tourism & Hospitality, and Business Analytics), the Global Hybrid MBA Saudi Arabia and its 12 specialisations, the Online Masters in Business Management, the Online Masters in HRM, the Online Masters in Data Science, the Online Masters in Data Engineering, the Online Masters in Public Health, and the online BA top-ups in Business Management, Marketing Management and Business Enterprise. From King's College London: the Online MSc Marketing, whose page lists AMBA, AACSB and EQUIS. Only 6% of the world's business schools are AACSB accredited.",
+    "facts": [
+      "Includes the Global Online MBA from the University of Hull, which is also AMBA accredited",
+      "Includes the Edinburgh Napier AACSB Online MBA and the Global Hybrid MBA Saudi Arabia, each with 12 specialisations",
+      "Includes all of these Edinburgh Napier programmes: Online Masters in Business Management, Online Masters in HRM, Online Masters in Data Science, Online Masters in Data Engineering, Online Masters in Public Health, BA Business Management Top-up, BA Marketing Management Top-up, BA Business Enterprise Top-up",
+      "Includes the University of Hull Online MSc in Digital Transformation and Online MSc in Supply Chain Management & Logistics, and the King's College London Online MSc Marketing"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/business-management-masters-online.md",
+      "courses/hr-management-masters-online.md",
+      "courses/data-science-masters-online.md",
+      "courses/data-engineering-masters-online.md",
+      "courses/public-health-masters-online.md",
+      "courses/business-management-ba-top-up.md",
+      "courses/marketing-management-ba-top-up.md",
+      "courses/business-enterprise-ba-top-up.md",
+      "courses/digital-transformation-masters-online.md",
+      "courses/logistics-supply-chain-masters-online.md",
+      "courses/marketing-masters-online.md"
+    ]
+  },
+  {
+    "id": "accreditations-bps",
+    "input": "Are any online psychology MSc degrees delivered through Aldermoor Education accredited by the British Psychological Society?",
+    "expectedOutput": "Yes. Three online MSc degrees are accredited by the British Psychological Society (BPS), and all three are from the University of Derby: the Online Masters Psychology, the Online MSc Health Psychology and the MSc Forensic Psychology. The Online Masters Psychology is a 180-credit course that confers Graduate Basis for Chartered Membership (GBC) with the BPS, the first step towards becoming a Chartered Psychologist. The Health Psychology and Forensic Psychology MScs are Stage 1 qualifications for people who already hold GBC, leading on to Stage 2 training. Each takes 2-3 years part time and costs GBP 9,720.",
+    "facts": [
+      "The BPS accredited psychology MScs are from the University of Derby",
+      "Includes all of: Online Masters Psychology, Online MSc Health Psychology, MSc Forensic Psychology",
+      "The Online Masters Psychology confers Graduate Basis for Chartered Membership (GBC) with the BPS"
+    ],
+    "sources": [
+      "courses/psychology-masters-online.md",
+      "courses/health-psychology-masters-online.md",
+      "courses/forensic-psychology-masters-online.md"
+    ]
+  },
+  {
+    "id": "masters-in-education-specialisations",
+    "input": "What specialisations are available within the Online Masters in Education delivered with the University of Dundee?",
+    "expectedOutput": "The University of Dundee Online Masters in Education (MEd) offers six specialisations: Special Education (Inclusive Education), Early Childhood Education & Nursery, TESOL (Teaching English to Speakers of Other Languages), International Education, Educational Leadership, and Teaching, Leading and Learning. You can also study the general Masters in Education. The degree has flexible entry and exit points at PG Certificate, PG Diploma and Masters level. The MEd and all its specialisations meet the requirements for Advanced IB certifications and are recognised by the General Teaching Council for Scotland (GTCS). The accelerated route takes 20 months, and tuition is USD 20,800 (USD 745 a month).",
+    "facts": [
+      "There are six specialisations",
+      "Includes all of: Special Education (Inclusive Education), Early Childhood Education & Nursery, TESOL, International Education, Educational Leadership, Teaching, Leading and Learning",
+      "Students can enter or exit at PG Certificate, PG Diploma or Masters level"
+    ],
+    "sources": [
+      "courses/masters-education-online.md",
+      "courses/international-education-masters-online.md",
+      "courses/teaching-masters-online.md"
+    ]
+  },
+  {
+    "id": "global-hybrid-mba-delivery",
+    "input": "What is the Global Hybrid MBA and how does it differ from fully online MBA programmes?",
+    "expectedOutput": "The Global Hybrid MBA Saudi Arabia from Edinburgh Napier University combines online learning with in-person workshops. Unlike fully online MBAs, the Hybrid MBA includes university-led live online lectures plus optional in-person assignment support workshops held in Riyadh and Jeddah, Saudi Arabia. These workshops provide networking opportunities with peers, discussion of region-specific business challenges, and additional guidance on MBA assignments. The programme is AACSB accredited, takes 20 months to complete, and offers 12 MBA specialisation options. Students can complete the MBA entirely online if they choose not to attend workshops, but the hybrid format offers enhanced support and networking.",
+    "facts": [
+      "It combines university-led live online lectures with optional in-person assignment support workshops in Riyadh and Jeddah",
+      "The workshops are optional and the MBA can be completed entirely online",
+      "It is an AACSB accredited Edinburgh Napier University MBA that takes 20 months",
+      "It offers 12 MBA specialisations"
+    ],
+    "sources": [
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "duration-global-online-mba",
+    "input": "How long does the Global Online MBA with the University of Hull typically take to complete?",
+    "expectedOutput": "The Global Online MBA with the University of Hull typically takes 24 months (2 years) to complete. The programme is 100% online with optional UK campus residentials available. The core is 9 modules of 15 credits each plus a 30-credit MBA Project and Consultancy. The flexible online format allows students to study while working full-time.",
+    "facts": [
+      "It takes 24 months (2 years)",
+      "It is 100% online with optional UK campus residentials"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "duration-online-msc-ai",
+    "input": "What is the typical duration for the Online MSc in Artificial Intelligence?",
+    "expectedOutput": "The Online MSc in Artificial Intelligence from the University of Hull typically takes 2 years to complete. The programme is delivered fully online with coursework-based assessments (no exams). Students learn Python, AI algorithms, Machine Learning, Deep Learning, and the ethical aspects of AI. The tuition fee is GBP 8,950, payable in monthly instalments of GBP 500.",
+    "facts": [
+      "It takes 2 years",
+      "It is an online MSc from the University of Hull",
+      "Tuition is GBP 8,950"
+    ],
+    "sources": [
+      "courses/artificial-intelligence-masters-online.md"
+    ]
+  },
+  {
+    "id": "can-i-apply-msc-data-science",
+    "input": "Can I apply to the Online MSc in Data Science with a non-technical undergraduate degree?",
+    "expectedOutput": "Possibly. The Online MSc in Data Science from Edinburgh Napier University normally needs a Bachelor's degree at 2:2 or above in an appropriate field, for example software development, business or computing analytics, so a business degree can qualify. The University may also consider qualifications that show knowledge at SCQF level 10. Applicants would normally be in a job role related to data science, with some experience of technologies such as databases or software development, and the Advanced Professional Practice module needs your employer to commit 10-15 hours of your work time per week for 12 months. If your degree and job are not data-related, the MSc in Data Engineering may suit you better: it is aimed at practitioners with a background in business, quantitative science or computing, and it may consider lesser qualifications if you have sufficiently relevant work experience. Discuss your profile with an Aldermoor Academic Consultant.",
+    "facts": [
+      "Data Science normally needs a Bachelor's degree at 2:2 or above in an appropriate field such as software development, business or computing analytics",
+      "Applicants are normally in a job role related to data science with some experience of databases, software development or related technologies",
+      "The employer must commit 10-15 hours of work time per week for the 12-month work-based module",
+      "The MSc in Data Engineering is aimed at practitioners with a background in business, quantitative science or computing"
+    ],
+    "sources": [
+      "courses/data-science-masters-online.md",
+      "courses/data-engineering-masters-online.md"
+    ]
+  },
+  {
+    "id": "can-i-apply-global-online-mba-with-2-years-work",
+    "input": "Can I apply to the Global Online MBA with only 2 years of work experience?",
+    "expectedOutput": "The standard entry requirement for the Global Online MBA with the University of Hull is three years of managerial work experience plus an undergraduate degree (normally 2:1 or above). With only 2 years of work experience, you would not meet the standard entry criteria. However, there is a non-standard entry route for applicants with 7 or more years of managerial experience in a business context who may not have a degree, requiring a portfolio of evidence. The AACSB Online MBA with Edinburgh Napier University requires only 2 years of work experience, which may be a suitable alternative if you have less experience.",
+    "facts": [
+      "Standard entry needs three years of managerial work experience and an undergraduate degree (normally 2:1 or above)",
+      "Says 2 years of experience does not meet the standard entry requirement",
+      "Non-standard entry needs 7 or more years of managerial experience in a business context plus a portfolio of evidence",
+      "The Edinburgh Napier AACSB Online MBA needs only 2 years of work experience (with a 2:2 degree)"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md"
+    ]
+  },
+  {
+    "id": "credit-transfer-question",
+    "input": "Can I transfer credits from the Online MSc in Data Engineering to the Online MSc in Data Science through Aldermoor Education?",
+    "expectedOutput": "Both the Online MSc in Data Engineering and the Online MSc in Data Science are Edinburgh Napier University programmes, but the course pages do not describe any credit transfer between them, and neither page mentions Recognition of Prior Learning. Whether completed Data Engineering modules could count towards Data Science would be up to Edinburgh Napier University. Speak to your Aldermoor Academic Consultant about your situation before you plan around it.",
+    "facts": [
+      "Both programmes are from Edinburgh Napier University",
+      "Says the pages do not describe any credit transfer between the two programmes",
+      "Suggests speaking to an Aldermoor Academic Consultant"
+    ],
+    "sources": [
+      "courses/data-engineering-masters-online.md",
+      "courses/data-science-masters-online.md"
+    ]
+  },
+  {
+    "id": "difference-aacsb-global-mba",
+    "input": "What is the difference between the AACSB Online MBA and the Global Online MBA?",
+    "expectedOutput": "The AACSB Online MBA is delivered by Edinburgh Napier University and offers 12 specialist pathway options (Finance, Marketing, HR, Healthcare Management, Business Analytics, etc.). It requires a 2:2 degree plus 2 years work experience and costs GBP 12,900 (GBP 510 a month). The Global Online MBA is delivered by the University of Hull and is accredited by AACSB and AMBA, with Chartered Management Institute (CMI) membership upon graduation. It requires a 2:1 degree plus 3 years managerial experience and costs GBP 14,500 (GBP 810 a month). The Hull MBA takes 24 months, while Edinburgh Napier's takes 21 months on the accelerated route or 33 months on the normal route. Both are fully online with no exams.",
+    "facts": [
+      "The AACSB Online MBA is from Edinburgh Napier University and costs GBP 12,900",
+      "The Global Online MBA is from the University of Hull, costs GBP 14,500, and is accredited by AACSB and AMBA with CMI membership",
+      "The Edinburgh Napier MBA takes 21-33 months and the Hull MBA takes 24 months",
+      "Edinburgh Napier needs a 2:2 degree plus 2 years of work experience; Hull needs a 2:1 degree plus 3 years of managerial experience"
+    ],
+    "sources": [
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "is-aldermoor-education-a-university",
+    "input": "Is Aldermoor Education a university or does it work with UK partner universities to deliver degrees?",
+    "expectedOutput": "Aldermoor Education is not a university itself. It is an education consultancy and student support provider that partners with UK universities to deliver online degrees. Established in 1993 in Dubai, UAE, Aldermoor Education has over 31 years of experience helping more than 20,000 graduates from 50+ countries achieve degrees from UK universities. They offer 80+ courses through 8 partner universities. The actual degrees are awarded by the partner universities (Edinburgh Napier, Hull, Northampton, Nottingham, Dundee, Derby, Leicester, King's College London). Aldermoor Education provides student support, guidance in choosing programmes, application assistance, and administrative support throughout the student journey. They won Small Business of the Year in 2016.",
+    "facts": [
+      "Says Aldermoor Education is not a university and works with UK partner universities that award the degrees",
+      "It was established in 1993 in Dubai, UAE",
+      "It has 8 partner universities",
+      "It has helped over 20,000 graduates"
+    ],
+    "sources": [
+      "company/about.md"
+    ]
+  },
+  {
+    "id": "aldermoor-university-partners",
+    "input": "Which UK universities partner with Aldermoor Education to deliver online degrees?",
+    "expectedOutput": "Aldermoor Education partners with eight UK universities: Edinburgh Napier University (AACSB Online MBA, Global Hybrid MBA Saudi Arabia, MSc programmes such as Data Science, Public Health and Construction Project Management, and BA/BSc top-ups), University of Hull (Global Online MBA, MSc AI, MSc Engineering Management, MSc Healthcare Leadership), University of Northampton (Executive MBA, Executive MBA Top-up, DBA), University of Nottingham (PGCE International), University of Dundee (Masters in Education programmes and Infection Control & Prevention), University of Derby (psychology degrees and the BA Accounting & Finance Top-up), University of Leicester (distance learning masters such as Diabetes Care, Museum Studies and Risk, Crisis & Disaster Management), and King's College London (part-time online masters and LLMs such as MSc Digital Economies and the International Corporate & Commercial Law LLM).",
+    "facts": [
+      "Includes all of: Edinburgh Napier University, University of Hull, University of Northampton, University of Nottingham, University of Dundee, University of Derby, University of Leicester, King's College London",
+      "There are eight partner universities",
+      "The University of Northampton offers the Executive MBA and the DBA",
+      "The University of Derby offers the psychology degrees"
+    ],
+    "sources": [
+      "company/about.md",
+      "courses/executive-mba.md",
+      "courses/dba-doctor-of-business-administration.md",
+      "courses/psychology-masters-online.md",
+      "courses/construction-project-management-masters-online.md",
+      "courses/diabetes-care-masters-online.md",
+      "courses/corporate-commercial-law-masters-llm.md",
+      "courses/infection-control-masters-online.md"
+    ]
+  },
+  {
+    "id": "contact-aldermoor-education",
+    "input": "How can I contact Aldermoor Education for enquiries about online degrees?",
+    "expectedOutput": "You can contact Aldermoor Education through multiple channels. Email: info@aldermoor.example. Phone: +000 000 0000. WhatsApp: 000 000 0000. Their office address is: PO Box 00000, Dubai, UAE. They also have regional email contacts for specific areas: africa@aldermoor.example (Africa), asia@aldermoor.example (Asia), canada@aldermoor.example (Canada), europe@aldermoor.example (Europe), and middleeast@aldermoor.example (Middle East). You can also connect via social media on Facebook, Instagram, YouTube, LinkedIn, and Twitter/X.",
+    "facts": [
+      "The main email is info@aldermoor.example",
+      "The phone number is +000 000 0000 and WhatsApp is 000 000 0000",
+      "The address is PO Box 00000, Dubai, UAE",
+      "Regional emails include all of: africa@aldermoor.example, asia@aldermoor.example, canada@aldermoor.example, europe@aldermoor.example, middleeast@aldermoor.example"
+    ],
+    "sources": [
+      "company/contact.md",
+      "company/global-presence.md"
+    ]
+  },
+  {
+    "id": "student-support-application",
+    "input": "What support does Aldermoor Education provide during the application process?",
+    "expectedOutput": "Aldermoor Education provides support throughout the application process. Each prospective student works with a personal Academic Consultant (also called a Higher Education Consultant) who guides them in choosing the right UK degree for their career and personal goals and helps them make a successful application. Consultants explain entry requirements, English language test options and non-standard or alternative entry routes, and they advise on fees, grants and payment plans, including travel bursaries on some programmes. For the DBA, support includes pre-submission mentoring on the application and research proposal from a Senior Professor at Northampton Business School, and guidance for the doctoral panel interview.",
+    "facts": [
+      "Each applicant works with a personal Aldermoor Academic Consultant or Higher Education Consultant",
+      "Consultants help choose the right programme and make a successful application",
+      "Consultants advise on entry requirements, English language test options and non-standard entry routes",
+      "DBA applicants get research proposal pre-submission mentoring and guidance for the panel interview"
+    ],
+    "sources": [
+      "company/about.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/online-mba-hull.md",
+      "courses/executive-mba.md",
+      "courses/dba-doctor-of-business-administration.md",
+      "courses/pgce-postgraduate-certificate-in-education.md"
+    ]
+  },
+  {
+    "id": "online-vs-hybrid-delivery",
+    "input": "What's the difference between fully online and hybrid programmes like the Global Hybrid MBA?",
+    "expectedOutput": "Fully online programmes like the Global Online MBA (Hull) are delivered entirely through virtual learning environments with optional UK campus residentials. All lectures, materials, and assessments are accessed online 24/7, providing maximum flexibility. Hybrid programmes like the Global Hybrid MBA Saudi Arabia combine online delivery with in-person components. The Hybrid MBA includes university-led live online lectures plus optional face-to-face assignment support workshops in Riyadh and Jeddah. These workshops provide networking with peers, regional business discussions, and tutor guidance. Both lead to the same degree as on-campus students, and the Hybrid MBA page notes that the certificate has no mention of 'Online'.",
+    "facts": [
+      "The Global Online MBA (Hull) is 100% online with optional UK campus residentials",
+      "The Global Hybrid MBA Saudi Arabia combines university-led live online lectures with optional in-person workshops in Riyadh and Jeddah",
+      "The Hybrid MBA workshops are optional, so it can be completed fully online",
+      "Both lead to the same degree as on-campus students"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "visa-immigration-question",
+    "input": "Do online degrees delivered through Aldermoor Education count for visa or immigration purposes abroad?",
+    "expectedOutput": "The pages do not give general visa or immigration guidance. They do note that the University of Northampton is WES (World Education Services) approved for immigration to the US and Canada, and that Edinburgh Napier University is WES approved, which the BSc Nursing Top-up page describes as required for immigration to Canada and the USA. Online graduates of these programmes receive the same degree as on-campus students. For any specific country or visa route, check the current rules with the relevant immigration authority, and ask an Aldermoor consultant for programme details.",
+    "facts": [
+      "The University of Northampton is WES approved for immigration to the US and Canada",
+      "Edinburgh Napier University is WES approved",
+      "Says the pages do not give general visa or immigration rules, so the user should check with the relevant authority"
+    ],
+    "sources": [
+      "courses/executive-mba.md",
+      "courses/nursing-bsc-online.md"
+    ]
+  },
+  {
+    "id": "scholarships-availability",
+    "input": "Are scholarships or grants available for Aldermoor Education online degrees?",
+    "expectedOutput": "Yes, Aldermoor Education offers various financial support options. Aldermoor Grants are discounts applied to course fees for specific programmes and regions (for example, Africa & Emerging Markets receive reduced fees on several programmes). Early Bird discounts are available on some programmes for students who pay early or by set deadlines (e.g., USD 3,000 off the Hybrid MBA Saudi Arabia for the first 20 students, AED 1,000 off the PGCE for the first 30 students). A travel bursary is available on the Executive MBA for students residing outside the UAE, and the DBA mentions a Global Bursary for candidates with excellent leadership experience. Referral incentives (e.g., AED 1,000 for PGCE referrals) allow students to reduce costs by referring friends. On the PGCE, students are not limited to one discount and can combine the offers if they meet the requirements.",
+    "facts": [
+      "Aldermoor Grants reduce course fees for some programmes and regions, such as Africa & Emerging Markets",
+      "The Global Hybrid MBA Saudi Arabia has a USD 3,000 early bird grant for the first 20 students",
+      "The PGCE has an AED 1,000 early bird offer and an AED 1,000 referral fee",
+      "A travel bursary is available on the Executive MBA for students residing outside the UAE"
+    ],
+    "sources": [
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/pgce-postgraduate-certificate-in-education.md",
+      "courses/executive-mba.md",
+      "courses/dba-doctor-of-business-administration.md"
+    ]
+  },
+  {
+    "id": "online-masters-healthcare-leadership",
+    "input": "What does the Online MSc in Healthcare Leadership cover?",
+    "expectedOutput": "The Online MSc in Healthcare Leadership is from the University of Hull. It explores leadership in healthcare systems in a global context and teaches leadership frameworks and evidence-based approaches for healthcare organisations. The core modules are Self as Leader; Supporting Change, Innovation and Problem-Solving; Promoting Quality and Safety in Healthcare; Global Perspectives on Healthcare Policy (30 credits each); and a 60-credit Capstone Project. It is delivered online over 2 years, and all assessment is coursework submitted online, with no exams. Tuition is GBP 9,950, or GBP 555 a month. Graduates can work in roles such as healthcare provider leadership, clinical leadership, healthcare commissioning and health policy.",
+    "facts": [
+      "The programme is from the University of Hull",
+      "Core modules include all of: Self as Leader; Supporting Change, Innovation and Problem-Solving; Promoting Quality and Safety in Healthcare; Global Perspectives on Healthcare Policy; Capstone Project",
+      "It is delivered online over 2 years with coursework only and no exams",
+      "Tuition is GBP 9,950 (GBP 555 per month)"
+    ],
+    "sources": [
+      "courses/healthcare-leadership-masters-online.md"
+    ]
+  },
+  {
+    "id": "switch-mba-to-msc-mid-study",
+    "input": "Can I switch from an online MBA programme to an online MSc programme mid-study?",
+    "expectedOutput": "The course pages do not describe any policy for switching from an online MBA to an online MSc partway through. Any change would depend on the university that awards your degree and on the two programmes involved. Speak to your Aldermoor Academic Consultant about your situation before making plans.",
+    "facts": [
+      "Says the pages do not describe a policy for switching from an MBA to an MSc mid-study",
+      "Suggests speaking to an Aldermoor Academic Consultant"
+    ],
+    "sources": [
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "masters-international-education-entry",
+    "input": "Can I apply to the Online Masters in International Education with only teaching experience and no degree?",
+    "expectedOutput": "Not through standard entry. The Online Masters in International Education is a pathway of the University of Dundee Masters in Education, and both of its entry routes need a degree. The workplace-based route needs an undergraduate degree in any discipline and current work in an educational setting. The non-workplace-based route needs you to be a graduate in any discipline with previous experience in an educational setting. If you do not meet these requirements, the Dundee Masters in Education offers Recognition of Prior Learning (RPL), which allows relevant professional experience or previous study to be considered in place of formal qualifications. RPL claims must match existing modules on the course with equivalent content. Speak to your Aldermoor consultant about RPL.",
+    "facts": [
+      "Both the workplace-based and non-workplace-based routes require an undergraduate degree in any discipline",
+      "Recognition of Prior Learning (RPL) can allow professional experience or previous study to be considered in place of formal qualifications",
+      "RPL claims must match existing modules on the course with equivalent content"
+    ],
+    "sources": [
+      "courses/international-education-masters-online.md",
+      "courses/masters-education-online.md"
+    ]
+  },
+  {
+    "id": "online-masters-public-health",
+    "input": "Is the Online Masters in Public Health suitable for applicants without a health background?",
+    "expectedOutput": "The Online Masters in Public Health from Edinburgh Napier University typically requires a Bachelor (Honours) Degree at 2:2 or above in a Health or Health Sciences related subject. However, other qualifications and experience that demonstrate appropriate knowledge and skills may be considered through the university's Recognition of Prior Learning process on an individual basis. The programme is relevant to professionals aiming to develop careers within public health as well as those wishing to promote public health as part of their current professional role. Contact a Aldermoor Academic Consultant to discuss whether your background may qualify you for entry.",
+    "facts": [
+      "Entry normally needs a Bachelor (Honours) Degree at 2:2 or above in a Health or Health Sciences related subject",
+      "Other qualifications or experience may be considered through the recognition of prior learning process on an individual basis",
+      "The programme is from Edinburgh Napier University"
+    ],
+    "sources": [
+      "courses/public-health-masters-online.md"
+    ]
+  },
+  {
+    "id": "online-topups-list",
+    "input": "Which online BSc and BA top-up degrees are available through Aldermoor Education?",
+    "expectedOutput": "Aldermoor Education offers these online bachelor's top-up degrees. From Edinburgh Napier University: the Online BSc in Nursing Top-up (for Registered Nurses with a nursing diploma), the Online BSc in Computing Top-up, the Online BA in Business Management Top-up, the Online Bachelors in Marketing Management Top-up, and the Online BA in Business Enterprise Top-up. From the University of Derby: the Online Accounting & Finance BA Top-up (Hons). These are for students who already hold a diploma-level qualification, such as an HND, a Foundation Degree or equivalent, and want to upgrade to a full bachelor's degree. There is also a postgraduate Executive MBA (Top-up) from the University of Northampton, which upgrades a postgraduate diploma in business or management to an MBA.",
+    "facts": [
+      "Includes all of: BSc Nursing Top-up, BSc Computing Top-up, BA Business Management Top-up, BA Marketing Management Top-up, BA Business Enterprise Top-up, BA Accounting & Finance Top-up",
+      "The BA Accounting & Finance Top-up is from the University of Derby and the other five are from Edinburgh Napier University",
+      "The top-ups are for holders of diploma-level qualifications such as an HND or Foundation Degree"
+    ],
+    "sources": [
+      "courses/nursing-bsc-online.md",
+      "courses/computing-bsc-online.md",
+      "courses/business-management-ba-top-up.md",
+      "courses/marketing-management-ba-top-up.md",
+      "courses/business-enterprise-ba-top-up.md",
+      "courses/accounting-finance-ba-top-up.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "no-degree-long-experience-options",
+    "input": "I've worked for 15 years without finishing a degree; what options do I have with Aldermoor Education?",
+    "expectedOutput": "With 15 years of work experience and no degree, you have several options through Aldermoor Education. For MBA programmes: the Global Online MBA (Hull) offers non-standard entry for applicants with 7+ years of managerial experience in a business context plus a portfolio of evidence, even without a degree. The Executive MBA (Northampton) may exceptionally admit students without degree qualifications if they have at least 5 years of management experience. Edinburgh Napier University's Online MBA and Global Hybrid MBA Saudi Arabia have an alternative admission route for applicants without a bachelor's degree who have significant relevant work experience. For a first degree: Edinburgh Napier's online BA top-ups in Business Management, Marketing Management and Business Enterprise accept non-standard applicants with generally 5 or more years of relevant work experience. Some other programmes use Recognition of Prior Learning (RPL), such as the University of Dundee Masters in Education. Contact a Aldermoor Academic Consultant who can assess your profile and recommend suitable programmes.",
+    "facts": [
+      "The Global Online MBA (Hull) has non-standard entry for 7 or more years of managerial experience in a business context plus a portfolio of evidence",
+      "The Executive MBA (Northampton) can exceptionally admit applicants without a degree who have at least 5 years of management experience",
+      "The Edinburgh Napier Online MBA can admit applicants without a bachelor's degree based on significant relevant work experience",
+      "The Edinburgh Napier BA top-ups in Business Management, Marketing Management and Business Enterprise accept non-standard entry with generally 5 or more years of relevant work experience"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/executive-mba.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/business-management-ba-top-up.md",
+      "courses/marketing-management-ba-top-up.md",
+      "courses/business-enterprise-ba-top-up.md",
+      "courses/masters-education-online.md"
+    ]
+  },
+  {
+    "id": "mba-without-bachelors-apel",
+    "input": "Can I apply for the AACSB Online MBA through Aldermoor Education without a bachelor's degree using APEL?",
+    "expectedOutput": "Yes. The AACSB Online MBA from Edinburgh Napier University has an alternative admission route: if you do not have the standard bachelor's degree, you can apply based on your work experience and history, as long as it is significant and relevant to the industry. The standard requirement is a Bachelor (Honours) Degree at 2:2 or above plus 2 years work experience. The pages call this an alternative admission route and do not use the term APEL, and they do not give a minimum number of years for it. Applicants on this route are assessed case by case, so discuss your experience with an Aldermoor Academic Consultant.",
+    "facts": [
+      "Applicants without a bachelor's degree can apply based on significant relevant work experience",
+      "The standard requirement is a Bachelor (Honours) Degree at 2:2 or above plus 2 years of work experience",
+      "Says no minimum number of years is stated for the alternative route"
+    ],
+    "sources": [
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/project-management-mba-online.md"
+    ]
+  },
+  {
+    "id": "apel-definition-aldermoor",
+    "input": "What does APEL mean and how does it work for Aldermoor Education programme entry decisions?",
+    "expectedOutput": "The course pages don't use the term APEL. The closest process they describe is Recognition of Prior Learning (RPL), where the university counts relevant professional experience or previous study. It is used in two ways. For entry, some programmes accept applicants without the standard qualification through RPL, assessed case by case. For example, the University of Dundee Infection Control & Prevention courses offer a flexible RPL route for applicants without a degree, where significant learning from previous education and work experience can be assessed for credit, and Edinburgh Napier University considers mature applicants for its BA top-ups using RPL. For credit, the University of Dundee Masters in Education pathways accept RPL claims that match existing modules with equivalent content, and the Educational Leadership pathway allows RPL for up to 50% of the course, subject to approval. The university assesses each claim. Speak to your Aldermoor consultant to see whether RPL applies to you.",
+    "facts": [
+      "Explains APEL through the Recognition of Prior Learning (RPL) process the pages describe, since the pages do not use the term APEL",
+      "RPL claims must match existing modules on the course with equivalent content (University of Dundee Masters in Education pathways)",
+      "For applicants without a degree, RPL is evaluated case by case, for example on the University of Dundee Infection Control & Prevention courses",
+      "Applicants should speak to an Aldermoor consultant about RPL"
+    ],
+    "sources": [
+      "courses/masters-education-online.md",
+      "courses/educational-leadership-masters-online.md",
+      "courses/infection-control-masters-online.md",
+      "courses/infection-control-pg-cert-online.md",
+      "courses/infection-control-pg-diploma-online.md",
+      "courses/business-management-ba-top-up.md",
+      "courses/computing-bsc-online.md"
+    ]
+  },
+  {
+    "id": "experience-requirements-mba",
+    "input": "How many years of work experience do I need to apply for the Global Online MBA with Aldermoor Education?",
+    "expectedOutput": "The Global Online MBA with the University of Hull requires three years of managerial work experience for standard entry, along with an undergraduate degree (normally 2:1 or above). For non-standard entry (without a degree), you need 7 or more years of managerial work experience in a business context, plus a portfolio of evidence demonstrating your ability to succeed on the programme. By comparison, the AACSB Online MBA with Edinburgh Napier requires only 2 years of work experience with a 2:2 degree, making it accessible to those with less experience.",
+    "facts": [
+      "Standard entry to the Global Online MBA (University of Hull) needs three years of managerial work experience",
+      "Standard entry also needs an undergraduate degree, normally 2:1 or above",
+      "Non-standard entry without a degree needs 7 or more years of managerial experience in a business context plus a portfolio of evidence"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md"
+    ]
+  },
+  {
+    "id": "eligibility-decision-university-vs-aldermoor",
+    "input": "Who decides admission eligibility for Aldermoor Education programmes — Aldermoor Education or the university?",
+    "expectedOutput": "Final admission decisions are made by the awarding university, not Aldermoor Education. Aldermoor Education is an education consultancy that guides students in choosing the right UK degree and helps them make a successful application. Its Academic Consultants help prospective students understand entry requirements, discuss their eligibility and options, and prepare their applications, but the university makes the official decision. For example, when an applicant does not meet the standard entry requirements, it is the university that decides whether their work experience is enough, and it assesses each case individually.",
+    "facts": [
+      "The awarding university makes the admission decision, not Aldermoor Education",
+      "Aldermoor Education guides students in choosing a degree and helps them with their application, and its consultants discuss eligibility with them",
+      "Non-standard entry, such as lesser qualifications with relevant work experience, is considered by the university case by case"
+    ],
+    "sources": [
+      "company/about.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/healthcare-management-mba-online.md",
+      "courses/business-management-ba-top-up.md",
+      "courses/forensic-psychology-bsc-online.md"
+    ]
+  },
+  {
+    "id": "compare-global-online-vs-aacsb-mba",
+    "input": "What's the difference between the Global Online MBA and the AACSB Online MBA offered through Aldermoor Education?",
+    "expectedOutput": "The Global Online MBA is from the University of Hull and is accredited by AACSB, AMBA and CMI. It takes 24 months, costs GBP 14,500 (GBP 810 a month), requires 3 years of managerial experience with a degree normally at 2:1 or above, and includes CMI Chartered Manager membership and a Level 7 CMI Diploma. The AACSB Online MBA is from Edinburgh Napier University with AACSB accreditation. It takes 21 months on the accelerated route or 33 months on the normal route, costs GBP 12,900 (GBP 10,200 for Africa & Emerging Markets after a GBP 2,700 Aldermoor Grant), requires 2 years of work experience with a 2:2 degree, and offers 12 specialist routes (Finance, Marketing, HR, Healthcare Management, etc.). Both are fully online with no exams and confer the same MBA as on-campus students.",
+    "facts": [
+      "The Global Online MBA is from the University of Hull, takes 24 months and costs GBP 14,500",
+      "The AACSB Online MBA is from Edinburgh Napier University, takes 21 to 33 months and costs GBP 12,900",
+      "Hull is accredited by AACSB, AMBA and CMI, while Edinburgh Napier is AACSB accredited",
+      "Hull needs 3 years of managerial experience and a 2:1 degree; Edinburgh Napier needs 2 years of work experience and a 2:2 degree"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md"
+    ]
+  },
+  {
+    "id": "global-hybrid-mba-explanation",
+    "input": "What is the Global Hybrid MBA with Aldermoor Education and how is it different from a fully online MBA?",
+    "expectedOutput": "The Global Hybrid MBA Saudi Arabia from Edinburgh Napier University is an AACSB-accredited programme that combines online learning with optional in-person workshops. It differs from fully online MBAs by offering university-led live online lectures (recorded for flexibility) plus optional face-to-face assignment support workshops in Riyadh and Jeddah. These workshops provide networking with peers, regional business discussions, and tutor guidance. The programme takes 20 months and offers 12 specialisation options. Tuition is USD 16,900 (after early bird grant). While the workshops are optional, attending them provides additional support and networking that fully online programmes lack.",
+    "facts": [
+      "The Global Hybrid MBA Saudi Arabia is an AACSB-accredited MBA from Edinburgh Napier University",
+      "It combines university-led live online lectures, which are recorded, with optional in-person assignment support workshops in Riyadh and Jeddah",
+      "The workshops are optional, so the MBA can be completed fully online",
+      "It takes 20 months and costs USD 16,900 after a USD 3,000 early bird grant (USD 19,900 course fee)"
+    ],
+    "sources": [
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "fastest-mba-duration",
+    "input": "Which Aldermoor Education MBA programme typically has the shortest completion time?",
+    "expectedOutput": "The shortest MBA is the Executive MBA (Top-up) from the University of Northampton at 9 months, but it is only for people who already hold a postgraduate diploma in business or management. Among full MBAs, the Executive MBA from the University of Northampton is the shortest at 18 months. The Global Hybrid MBA Saudi Arabia takes 20 months. The AACSB Online MBA from Edinburgh Napier University takes 21 months on the accelerated route (two modules at a time) or 33 months on the normal route. The Global Online MBA from the University of Hull takes 24 months.",
+    "facts": [
+      "The shortest MBA is the Executive MBA (Top-up) from the University of Northampton at 9 months, for holders of a postgraduate diploma in business or management",
+      "Among full MBAs, the Executive MBA from the University of Northampton is the shortest at 18 months",
+      "The Edinburgh Napier AACSB Online MBA takes 21 months on the accelerated route or 33 months on the normal route",
+      "The Global Hybrid MBA Saudi Arabia takes 20 months and the Hull Global Online MBA takes 24 months"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "mba-working-professionals",
+    "input": "Which MBA programmes from Aldermoor Education are suitable for full-time working professionals?",
+    "expectedOutput": "All MBA programmes offered through Aldermoor Education are designed for working professionals. The Global Online MBA (Hull) is 100% online with 24/7 access to materials and no exams. The AACSB Online MBA (Edinburgh Napier) is fully online with flexible study and assignment-only assessment. The Executive MBA (Northampton) combines online study with optional weekend workshops in the UAE. The Global Hybrid MBA Saudi Arabia offers online lectures with optional assignment support workshops in Riyadh/Jeddah. All programmes emphasise flexibility, allowing students to balance work, life, and study without taking career breaks.",
+    "facts": [
+      "All the MBAs are designed for working professionals who keep working while they study",
+      "The Global Online MBA (Hull) and the AACSB Online MBA (Edinburgh Napier) are 100% online and assignment-only with no exams",
+      "The Executive MBA (Northampton) is studied online with optional weekend workshops in the UAE",
+      "The Global Hybrid MBA Saudi Arabia has live online lectures with optional workshops in Riyadh and Jeddah"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/executive-mba.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "mba-fees-summary",
+    "input": "What are typical tuition costs for MBA programmes offered through Aldermoor Education?",
+    "expectedOutput": "MBA tuition through Aldermoor Education varies by programme. The Global Online MBA (University of Hull) costs GBP 14,500, or GBP 810 a month. The AACSB Online MBA (Edinburgh Napier University) costs GBP 12,900, or GBP 510 a month, and GBP 10,200 for Africa & Emerging Markets after a GBP 2,700 Aldermoor Grant (GBP 365 a month). The Executive MBA (University of Northampton) costs USD 14,900 after a USD 4,750 Aldermoor Grant on a USD 19,650 course fee, or USD 710 a month. The Global Hybrid MBA Saudi Arabia costs USD 16,900 after a USD 3,000 early bird grant on a USD 19,900 course fee (for the first 20 students), or USD 845 a month. For holders of a postgraduate diploma, the Executive MBA (Top-up) from Northampton costs USD 5,000, or USD 475 a month. All of them can be paid in monthly instalments.",
+    "facts": [
+      "The Global Online MBA (University of Hull) costs GBP 14,500",
+      "The AACSB Online MBA (Edinburgh Napier University) costs GBP 12,900, or GBP 10,200 for Africa & Emerging Markets after a GBP 2,700 grant",
+      "The Executive MBA (University of Northampton) costs USD 14,900 after a USD 4,750 grant on USD 19,650, and the Executive MBA (Top-up) costs USD 5,000",
+      "The Global Hybrid MBA Saudi Arabia costs USD 16,900 after a USD 3,000 early bird grant on USD 19,900"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "regional-fees-africa",
+    "input": "Are there region-specific tuition fees or discounts for Aldermoor Education programmes for students in Africa?",
+    "expectedOutput": "Yes. Many programmes list a lower Africa or Africa & Emerging Market fee after an Aldermoor Grant. For example, the Edinburgh Napier AACSB Online MBA is GBP 10,200 for Africa & Emerging Markets instead of GBP 12,900, after a GBP 2,700 grant. The Online Masters in Public Health is GBP 7,700 instead of GBP 8,800, after a GBP 1,100 grant. The Online Masters in Data Science is GBP 7,700 instead of GBP 8,400, after a GBP 700 grant. The University of Dundee Masters in Education pathways, such as International Education, cost USD 12,800 for Africa instead of USD 20,800 globally, from a USD 30,720 course fee with a USD 17,920 Aldermoor Grant. The Dundee early bird discount does not apply to students based in Africa. The Africa & Emerging Market list covers India, Ghana, Kenya, South Africa, Botswana, Uganda, Rwanda, Tanzania, Mauritius, Egypt, Nigeria, Jordan, Lebanon, Palestine, South Sudan, Libya, Zambia, Algeria, Tunisia, Angola, Gabon, Namibia, Zimbabwe, Morocco, Ethiopia, Iraq, Yemen and other African countries. Fees are determined by where you are currently working and residing.",
+    "facts": [
+      "Yes, many programmes have a reduced Africa or Africa & Emerging Market fee funded by an Aldermoor Grant",
+      "Gives at least one correct example, such as the Edinburgh Napier AACSB Online MBA at GBP 10,200 instead of GBP 12,900, the Online Masters in Public Health at GBP 7,700 instead of GBP 8,800, or the Dundee Masters in Education at USD 12,800 instead of USD 20,800",
+      "Fees are determined by where the applicant is currently working and residing"
+    ],
+    "sources": [
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/public-health-masters-online.md",
+      "courses/data-science-masters-online.md",
+      "courses/data-engineering-masters-online.md",
+      "courses/international-education-masters-online.md",
+      "courses/masters-education-online.md"
+    ]
+  },
+  {
+    "id": "regional-fees-middle-east",
+    "input": "Do tuition fees differ for MBA programmes through Aldermoor Education for students in the Middle East like Saudi Arabia?",
+    "expectedOutput": "For students in Saudi Arabia, there is the Global Hybrid MBA Saudi Arabia from Edinburgh Napier University, which is for Saudi residents. The course fee is USD 19,900, with an early bird grant of USD 3,000 for the first 20 students, bringing the net fee to USD 16,900 or USD 845 per month. It includes optional in-person workshops in Riyadh and Jeddah. Some Middle East countries get a reduced rate on Edinburgh Napier's online programmes. The Africa & Emerging Market list includes Jordan, Lebanon, Palestine, Iraq and Yemen, so the AACSB Online MBA is GBP 10,200 there after a GBP 2,700 Aldermoor Grant, instead of GBP 12,900. Saudi Arabia is not on that list. The Global Online MBA from Hull is GBP 14,500, and the Executive MBA from Northampton is USD 14,900 with workshops in the UAE and a travel bursary for students living outside the UAE. Fees are determined by where applicants are currently working and residing, so Middle East students should confirm current pricing with an Aldermoor consultant.",
+    "facts": [
+      "The Global Hybrid MBA Saudi Arabia has a USD 19,900 course fee and a USD 3,000 early bird grant for the first 20 students, so the net fee is USD 16,900 (USD 845 a month)",
+      "Edinburgh Napier's Africa & Emerging Market rate (AACSB Online MBA GBP 10,200 instead of GBP 12,900) covers Jordan, Lebanon, Palestine, Iraq and Yemen, but not Saudi Arabia",
+      "Fees are determined by where the applicant is currently working and residing"
+    ],
+    "sources": [
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/online-mba-hull.md",
+      "courses/executive-mba.md",
+      "company/global-presence.md"
+    ]
+  },
+  {
+    "id": "list-mbas",
+    "input": "list your mbas",
+    "expectedOutput": "Aldermoor Education offers MBA programmes from three UK universities. Edinburgh Napier University offers the AACSB Online MBA (GBP 12,900, 21-33 months) with 12 specialisations including Finance, HR, Marketing, Healthcare Management and Business Analytics. The University of Hull offers the Global Online MBA (GBP 14,500, 24 months), which is triple-accredited by AACSB, AMBA and CMI. The University of Northampton offers the Executive MBA (USD 14,900, 18 months) with optional UAE workshops, and the Executive MBA (Top-up) (USD 5,000, 9 months) for people who already hold a postgraduate diploma in business or management. For Saudi Arabia residents, there's also the Global Hybrid MBA Saudi Arabia from Edinburgh Napier (USD 16,900, 20 months) with optional in-person workshops in Riyadh and Jeddah.",
+    "facts": [
+      "Includes all of: AACSB Online MBA (Edinburgh Napier University), Global Online MBA (University of Hull), Executive MBA (University of Northampton), Executive MBA (Top-up) (University of Northampton), Global Hybrid MBA Saudi Arabia (Edinburgh Napier University)",
+      "The Edinburgh Napier AACSB Online MBA offers 12 specialisations",
+      "The Executive MBA (Top-up) is only for holders of a postgraduate diploma in business or management"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "what-mbas-available",
+    "input": "what mbas do you have",
+    "expectedOutput": "We offer five MBA programmes. The Global Online MBA from University of Hull (GBP 14,500, 24 months) is triple-accredited by AACSB, AMBA and CMI. The AACSB Online MBA from Edinburgh Napier University (GBP 12,900, 21-33 months) offers 12 specialisations. The Executive MBA from University of Northampton (USD 14,900, 18 months) includes optional weekend workshops in the UAE. The Executive MBA (Top-up) from Northampton (USD 5,000, 9 months) is for people who already hold a postgraduate diploma in business or management. The Global Hybrid MBA Saudi Arabia from Edinburgh Napier (USD 16,900, 20 months) combines live online lectures with optional workshops in Riyadh and Jeddah. The workshops are optional, so every programme can be studied online, and all are assessed through coursework rather than exams.",
+    "facts": [
+      "Includes all of: AACSB Online MBA (Edinburgh Napier University), Global Online MBA (University of Hull), Executive MBA (University of Northampton), Executive MBA (Top-up) (University of Northampton), Global Hybrid MBA Saudi Arabia (Edinburgh Napier University)",
+      "The Edinburgh Napier AACSB Online MBA offers 12 specialisations",
+      "The Executive MBA (Top-up) is only for holders of a postgraduate diploma in business or management"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "global-hybrid-mba-info",
+    "input": "tell me about global hybrid mba",
+    "expectedOutput": "The Global Hybrid MBA Saudi Arabia is an AACSB-accredited MBA from Edinburgh Napier University designed for professionals in Saudi Arabia. It costs USD 16,900 (after early bird grant) and takes 20 months to complete. The programme combines university-led live online lectures with optional in-person assignment support workshops in Riyadh and Jeddah. You can choose from 12 MBA specialisations including Finance, HR, Marketing, Healthcare Management, and Business Analytics. Entry requires a 2:2 degree plus 2 years work experience. All assessments are assignment-based with no exams, and the degree certificate is identical to on-campus students with no mention of 'online'. The next intake is January 2026.",
+    "facts": [
+      "The Global Hybrid MBA Saudi Arabia is an AACSB-accredited MBA from Edinburgh Napier University and costs USD 16,900 after a USD 3,000 early bird grant (USD 19,900 course fee)",
+      "It takes 20 months and combines live online lectures with optional in-person workshops in Riyadh and Jeddah",
+      "Entry needs a bachelor's degree at 2:2 or above plus 2 years of work experience",
+      "The next intake is January 2026, with a deadline of 23 January 2026"
+    ],
+    "sources": [
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "global-online-mba-info",
+    "input": "tell me about global online mba",
+    "expectedOutput": "The Global Online MBA from University of Hull is a prestigious triple-accredited programme (AACSB, AMBA, and CMI). It costs GBP 14,500 (GBP 810/month) and takes 24 months to complete. The programme is 100% online with optional UK campus residentials available. Upon graduation, you receive Chartered Management Institute membership and a Level 7 CMI Diploma. Entry requires a 2:1 degree plus 3 years managerial experience, or 7+ years managerial experience for non-standard entry without a degree. All assessment is coursework-based with no exams. The curriculum covers leadership, strategy, marketing, finance, digital transformation, and includes an MBA consultancy project. The next intake is January 2026 with a deadline of 5 January 2026.",
+    "facts": [
+      "The Global Online MBA is from the University of Hull and is accredited by AACSB, AMBA and CMI",
+      "It costs GBP 14,500 (GBP 810 a month) and takes 24 months, fully online",
+      "Standard entry needs a degree, normally 2:1, plus 3 years of managerial experience; non-standard entry needs 7 or more years of managerial experience plus a portfolio of evidence",
+      "The next intake is January 2026, with a deadline of 5 January 2026"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "global-hybrid-no-mba-keyword",
+    "input": "tell me about global hybrid",
+    "expectedOutput": "The Global Hybrid MBA Saudi Arabia is an AACSB-accredited MBA from Edinburgh Napier University. It costs USD 16,900 (after early bird grant) and takes 20 months. The programme combines online learning with optional in-person workshops in Riyadh and Jeddah for assignment support and networking. You can choose from 12 specialisations including Finance, Marketing, HR, Healthcare Management, and Business Analytics. Entry requires a 2:2 degree plus 2 years work experience. Assessments are assignment-based with no exams. The next intake is January 2026.",
+    "facts": [
+      "The Global Hybrid MBA Saudi Arabia is an AACSB-accredited MBA from Edinburgh Napier University and costs USD 16,900 after a USD 3,000 early bird grant (USD 19,900 course fee)",
+      "It takes 20 months and combines live online lectures with optional in-person workshops in Riyadh and Jeddah",
+      "Entry needs a bachelor's degree at 2:2 or above plus 2 years of work experience",
+      "The next intake is January 2026, with a deadline of 23 January 2026"
+    ],
+    "sources": [
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "global-online-no-mba-keyword",
+    "input": "tell me about global online",
+    "expectedOutput": "The Global Online MBA from University of Hull is triple-accredited by AACSB, AMBA, and CMI. It costs GBP 14,500 and takes 24 months to complete fully online. You receive CMI Chartered Manager membership upon graduation. Entry requires a 2:1 degree with 3 years managerial experience, or 7+ years experience for non-standard entry without a degree. All assessments are coursework-based with no exams. The next intake is January 2026 with deadline 5 January 2026.",
+    "facts": [
+      "The Global Online MBA is from the University of Hull and is accredited by AACSB, AMBA and CMI",
+      "It costs GBP 14,500 (GBP 810 a month) and takes 24 months, fully online",
+      "Standard entry needs a degree, normally 2:1, plus 3 years of managerial experience; non-standard entry needs 7 or more years of managerial experience plus a portfolio of evidence",
+      "The next intake is January 2026, with a deadline of 5 January 2026"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "sales-manager-no-degree",
+    "input": "im a sales manager of 15 years of experience but no degree what can i do",
+    "expectedOutput": "With 15 years of sales management experience and no degree, you have excellent options. The Global Online MBA from University of Hull offers non-standard entry for applicants with 7+ years of managerial experience in a business context, requiring a portfolio of evidence demonstrating your ability to succeed. The Executive MBA from University of Northampton may exceptionally admit students without degree qualifications if they have evidence of at least 5 years of management experience. Edinburgh Napier University may also consider applicants with sufficient relevant work experience for their AACSB Online MBA. Your extensive experience makes you a strong candidate for these pathways. I'd recommend speaking with an Academic Consultant to discuss which programme best suits your career goals.",
+    "facts": [
+      "The Hull Global Online MBA has non-standard entry without a degree for 7 or more years of managerial experience in a business context plus a portfolio of evidence",
+      "The Northampton Executive MBA may exceptionally admit applicants without a degree who have at least 5 years of management experience",
+      "Edinburgh Napier University may consider applicants with lesser qualifications if they have sufficient relevant work experience"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/executive-mba.md",
+      "courses/online-mba-edinburgh-napier.md"
+    ]
+  },
+  {
+    "id": "sales-to-leadership",
+    "input": "im in sales and i want to move to leadership what courses can i do",
+    "expectedOutput": "For transitioning from sales to leadership, an MBA would be ideal. The Online MBA in Leadership & Innovation from Edinburgh Napier University (GBP 12,900, 21-33 months) specifically focuses on developing higher-level leadership skills and innovation management. The Global Online MBA from Hull (GBP 14,500, 24 months) includes modules on Leadership Behaviours and Psychology, and grants CMI Chartered Manager membership. The Executive MBA from Northampton (USD 14,900, 18 months) emphasises Leadership in a Changing Context. All programmes teach strategic decision-making, people management, and organisational leadership. If you prefer a non-MBA route, the MSc in Human Resource Management (GBP 9,300) covers people and organisational development.",
+    "facts": [
+      "Recommends the Online MBA in Leadership & Innovation from Edinburgh Napier University (GBP 12,900, 21-33 months)",
+      "Mentions the Global Online MBA from the University of Hull (GBP 14,500, 24 months), which has a Leadership, Behaviours and Psychology module",
+      "Mentions the Executive MBA from the University of Northampton (USD 14,900, 18 months), which has a Leadership in a Changing Context module"
+    ],
+    "sources": [
+      "courses/leadership-innovation-mba-online.md",
+      "courses/online-mba-hull.md",
+      "courses/executive-mba.md",
+      "courses/hr-management-masters-online.md"
+    ]
+  },
+  {
+    "id": "hull-intake",
+    "input": "when is hulls intake",
+    "expectedOutput": "The University of Hull Global Online MBA has its next intake in January 2026. The application deadline is 5 January 2026.",
+    "facts": [
+      "The next University of Hull intake is January 2026",
+      "The application deadline is 5 January 2026"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/artificial-intelligence-masters-online.md",
+      "courses/digital-transformation-masters-online.md",
+      "courses/engineering-management-masters-online.md",
+      "courses/healthcare-leadership-masters-online.md",
+      "courses/logistics-supply-chain-masters-online.md"
+    ]
+  },
+  {
+    "id": "mbas-under-10k",
+    "input": "show me mbas under 10k",
+    "expectedOutput": "Yes, we have an MBA under 10k. The Executive MBA Top-up from University of Northampton costs USD 5,000 (USD 475/month) and takes just 9 months. It's designed for professionals who already hold a PG Diploma in business or management (120 credits at Level 7) and want to complete a full MBA. You'll complete the Critical Issues in Business module and a Business Research Project to earn your MBA. If you don't have a PG Diploma, the AACSB Online MBA from Edinburgh Napier costs GBP 10,200 for Africa and Emerging Markets after a GBP 2,700 grant. The next intake for the MBA Top-up is July 2026.",
+    "facts": [
+      "The only MBA under 10k is the Executive MBA (Top-up) from the University of Northampton at USD 5,000",
+      "It requires a postgraduate diploma in business or management (120 credits at Level 7)",
+      "It takes 9 months and the next intake is July 2026",
+      "No full MBA is listed under 10k"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md",
+      "courses/banking-mba-online.md",
+      "courses/online-mba-business-analytics.md",
+      "courses/events-management-mba-online.md",
+      "courses/finance-mba-online.md",
+      "courses/healthcare-management-mba-online.md",
+      "courses/human-resources-mba-online.md",
+      "courses/information-systems-it-mba-online.md",
+      "courses/leadership-innovation-mba-online.md",
+      "courses/logistics-supply-chain-mba-online.md",
+      "courses/marketing-mba-online.md",
+      "courses/project-management-mba-online.md",
+      "courses/tourism-hospitality-mba-online.md",
+      "courses/banking-mba-saudi-arabia.md",
+      "courses/business-analytics-mba-saudi-arabia.md",
+      "courses/events-management-mba-saudi-arabia.md",
+      "courses/finance-mba-saudi-arabia.md",
+      "courses/healthcare-mba-saudi-arabia.md",
+      "courses/mba-human-resources-saudi-arabia.md",
+      "courses/information-systems-it-mba-saudi-arabia.md",
+      "courses/innovation-leadership-mba-saudi-arabia.md",
+      "courses/supply-chain-logistics-mba-saudi-arabia.md",
+      "courses/marketing-mba-saudi-arabia.md",
+      "courses/mba-project-management-saudi-arabia.md",
+      "courses/tourism-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "mbas-starting-jan",
+    "input": "show me mbas starting in jan",
+    "expectedOutput": "Three MBA programmes have January 2026 intakes: The Global Online MBA from University of Hull (GBP 14,500, deadline 5 Jan 2026), the AACSB Online MBA from Edinburgh Napier University (GBP 12,900, deadline 23 Jan 2026), and the Global Hybrid MBA Saudi Arabia (USD 16,900, deadline 23 Jan 2026). The Executive MBA from Northampton has a July 2026 intake instead.",
+    "facts": [
+      "Includes all of: Global Online MBA (University of Hull), AACSB Online MBA (Edinburgh Napier University, all specialisations), Global Hybrid MBA Saudi Arabia (Edinburgh Napier University, all specialisations)",
+      "The Hull deadline is 5 January 2026 and the Edinburgh Napier deadline (online and hybrid) is 23 January 2026",
+      "The Northampton Executive MBA starts in July 2026, not January"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md",
+      "courses/banking-mba-online.md",
+      "courses/online-mba-business-analytics.md",
+      "courses/events-management-mba-online.md",
+      "courses/finance-mba-online.md",
+      "courses/healthcare-management-mba-online.md",
+      "courses/human-resources-mba-online.md",
+      "courses/information-systems-it-mba-online.md",
+      "courses/leadership-innovation-mba-online.md",
+      "courses/logistics-supply-chain-mba-online.md",
+      "courses/marketing-mba-online.md",
+      "courses/project-management-mba-online.md",
+      "courses/tourism-hospitality-mba-online.md",
+      "courses/banking-mba-saudi-arabia.md",
+      "courses/business-analytics-mba-saudi-arabia.md",
+      "courses/events-management-mba-saudi-arabia.md",
+      "courses/finance-mba-saudi-arabia.md",
+      "courses/healthcare-mba-saudi-arabia.md",
+      "courses/mba-human-resources-saudi-arabia.md",
+      "courses/information-systems-it-mba-saudi-arabia.md",
+      "courses/innovation-leadership-mba-saudi-arabia.md",
+      "courses/supply-chain-logistics-mba-saudi-arabia.md",
+      "courses/marketing-mba-saudi-arabia.md",
+      "courses/mba-project-management-saudi-arabia.md",
+      "courses/tourism-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "cheapest-mba",
+    "input": "what's the cheapest mba",
+    "expectedOutput": "The cheapest MBA is the Executive MBA (Top-up) from University of Northampton at USD 5,000 (USD 475/month, 9 months). However, this requires an existing PG Diploma in business or management (120 credits at Level 7). For full MBA programmes, the Executive MBA from Northampton is USD 14,900 after a USD 4,750 Aldermoor Grant, and the AACSB Online MBA from Edinburgh Napier is GBP 12,900, reducing to GBP 10,200 for Africa and Emerging Markets after a GBP 2,700 Aldermoor Grant. These are in different currencies, so which full MBA is cheaper for you depends on the exchange rate and where you live. All programmes offer flexible monthly payment plans.",
+    "facts": [
+      "The cheapest MBA is the Executive MBA (Top-up) from the University of Northampton at USD 5,000",
+      "The Top-up requires an existing postgraduate diploma in business or management (120 credits at Level 7)",
+      "Among full MBAs, the lowest listed fees are the Northampton Executive MBA at USD 14,900 and the Edinburgh Napier AACSB Online MBA at GBP 12,900 (GBP 10,200 for Africa & Emerging Markets)"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md",
+      "courses/banking-mba-online.md",
+      "courses/online-mba-business-analytics.md",
+      "courses/events-management-mba-online.md",
+      "courses/finance-mba-online.md",
+      "courses/healthcare-management-mba-online.md",
+      "courses/human-resources-mba-online.md",
+      "courses/information-systems-it-mba-online.md",
+      "courses/leadership-innovation-mba-online.md",
+      "courses/logistics-supply-chain-mba-online.md",
+      "courses/marketing-mba-online.md",
+      "courses/project-management-mba-online.md",
+      "courses/tourism-hospitality-mba-online.md",
+      "courses/banking-mba-saudi-arabia.md",
+      "courses/business-analytics-mba-saudi-arabia.md",
+      "courses/events-management-mba-saudi-arabia.md",
+      "courses/finance-mba-saudi-arabia.md",
+      "courses/healthcare-mba-saudi-arabia.md",
+      "courses/mba-human-resources-saudi-arabia.md",
+      "courses/information-systems-it-mba-saudi-arabia.md",
+      "courses/innovation-leadership-mba-saudi-arabia.md",
+      "courses/supply-chain-logistics-mba-saudi-arabia.md",
+      "courses/marketing-mba-saudi-arabia.md",
+      "courses/mba-project-management-saudi-arabia.md",
+      "courses/tourism-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "fastest-mba",
+    "input": "what mba can i complete fastest",
+    "expectedOutput": "The fastest MBA is the Executive MBA Top-up from University of Northampton at just 9 months, but this requires an existing PG Diploma in business or management. For full MBA programmes, the Executive MBA from Northampton takes 18 months. The Global Hybrid MBA Saudi Arabia takes 20 months. The Edinburgh Napier AACSB Online MBA offers an accelerated route of 21 months (studying two modules at a time). The Global Online MBA from Hull takes 24 months.",
+    "facts": [
+      "The fastest MBA is the Executive MBA (Top-up) from the University of Northampton at 9 months, which needs an existing postgraduate diploma in business or management",
+      "Among full MBAs, the Executive MBA from the University of Northampton is the fastest at 18 months",
+      "The Edinburgh Napier AACSB Online MBA takes 21 months on the accelerated route",
+      "The Global Hybrid MBA Saudi Arabia takes 20 months and the Hull Global Online MBA takes 24 months"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "mba-with-workshops",
+    "input": "do you have any mbas with workshops",
+    "expectedOutput": "Yes, two MBA programmes include workshops. The Executive MBA from University of Northampton (USD 14,900, 18 months) includes 8 optional weekend workshops in the UAE taught live by UK faculty flown in from Northampton. The Global Hybrid MBA Saudi Arabia from Edinburgh Napier (USD 16,900, 20 months) offers optional in-person assignment support workshops in Riyadh and Jeddah. Both programmes can also be completed fully online if you prefer not to attend workshops. The Global Online MBA from Hull offers optional UK campus residentials.",
+    "facts": [
+      "The Executive MBA from the University of Northampton has eight optional weekend workshops in the UAE, taught live by faculty flown in from Northampton",
+      "The Global Hybrid MBA Saudi Arabia from Edinburgh Napier University has optional in-person assignment support workshops in Riyadh and Jeddah",
+      "The workshops are optional on both programmes"
+    ],
+    "sources": [
+      "courses/executive-mba.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "mba-accreditations",
+    "input": "what accreditations do your mbas have",
+    "expectedOutput": "Our MBA programmes hold prestigious accreditations. The Global Online MBA from Hull is triple-accredited by AACSB, AMBA (Association of MBAs), and CMI (Chartered Management Institute) - only the top 3% of business schools have both AACSB and AMBA. The AACSB Online MBA from Edinburgh Napier and the Global Hybrid MBA Saudi Arabia are AACSB accredited - only 6% of business schools worldwide have this. The Executive MBA from Northampton is TEF Silver accredited for teaching excellence and is WES approved for US and Canada immigration. The Hull and Northampton MBAs are also QAA quality assured.",
+    "facts": [
+      "The Global Online MBA (University of Hull) is accredited by AACSB, AMBA and CMI",
+      "The AACSB Online MBA (Edinburgh Napier University) and the Global Hybrid MBA Saudi Arabia are AACSB accredited",
+      "The University of Northampton (Executive MBA) holds TEF Silver and is WES approved for US and Canada immigration"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md",
+      "courses/executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "mba-no-exams",
+    "input": "can i get an mba without exams",
+    "expectedOutput": "Yes, all our MBA programmes are 100% coursework-based with no exams. The Global Online MBA (Hull), AACSB Online MBA (Edinburgh Napier), Executive MBA (Northampton), and Global Hybrid MBA Saudi Arabia all use assignment-based assessments including reports, essays, case studies, and a final MBA project. This makes them ideal for working professionals who want to apply learning directly to their work context.",
+    "facts": [
+      "Yes, MBAs without exams are available",
+      "The Global Online MBA (Hull), the AACSB Online MBA (Edinburgh Napier) and the Global Hybrid MBA Saudi Arabia are assignment-only with no exams",
+      "Assessment is coursework such as reports, essays, case studies and a final MBA project"
+    ],
+    "sources": [
+      "courses/online-mba-hull.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/executive-mba.md"
+    ]
+  },
+  {
+    "id": "mba-work-experience",
+    "input": "what work experience do i need for an mba",
+    "expectedOutput": "Work experience requirements vary by programme. The Edinburgh Napier AACSB Online MBA requires 2 years work experience with a 2:2 degree (or equivalent experience without a degree). The Global Online MBA from Hull requires 3 years managerial experience with a 2:1 degree, or 7+ years plus a portfolio of evidence for non-standard entry without a degree. The Executive MBA from Northampton requires 2 years management experience with a degree; exceptionally, applicants without a degree may be admitted with at least 5 years of management experience. Management experience typically includes managing people, processes, or resources.",
+    "facts": [
+      "The Edinburgh Napier AACSB Online MBA needs 2 years of work experience plus a 2:2 degree, and lesser qualifications may be considered with sufficient relevant experience",
+      "The Hull Global Online MBA needs 3 years of managerial experience plus a degree normally at 2:1, or 7 or more years of managerial experience plus a portfolio without a degree",
+      "The Northampton Executive MBA needs at least 2 years of management experience with a degree, and exceptionally 5 years of management experience without one"
+    ],
+    "sources": [
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/online-mba-hull.md",
+      "courses/executive-mba.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "mba-healthcare",
+    "input": "what mba is best for healthcare professionals",
+    "expectedOutput": "For healthcare professionals, the Online MBA in Healthcare Management from Edinburgh Napier University (GBP 12,900, 21-33 months) is designed for the healthcare sector. It combines the core MBA modules with healthcare modules on governance and accountability in healthcare, and health policy and public involvement, with a focus on clinical governance and patient-centred care. The programme is AACSB accredited and fully online with no exams. If you're in Saudi Arabia, the Global Hybrid MBA (Healthcare) Saudi Arabia is also available (USD 16,900, 20 months), with optional workshops in Riyadh and Jeddah. The Edinburgh Napier healthcare MBA suits people in social work, nursing, administration and management roles, and leads to management and administrative roles in the healthcare sector.",
+    "facts": [
+      "The Online MBA in Healthcare Management from Edinburgh Napier University costs GBP 12,900 and takes 21-33 months",
+      "It focuses on clinical governance, health policy and patient-centred care",
+      "It is AACSB accredited, fully online and has no exams",
+      "The Global Hybrid MBA (Healthcare) Saudi Arabia is available for Saudi residents at USD 16,900"
+    ],
+    "sources": [
+      "courses/healthcare-management-mba-online.md",
+      "courses/healthcare-mba-saudi-arabia.md",
+      "courses/enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "mba-saudi-arabia",
+    "input": "can i study mba from saudi arabia",
+    "expectedOutput": "Yes, all our MBA programmes are available to students in Saudi Arabia. The Global Hybrid MBA Saudi Arabia from Edinburgh Napier (USD 16,900, 20 months) is specifically designed for Saudi residents, combining online learning with optional in-person workshops in Riyadh and Jeddah. It offers 12 specialisations and the next intake is January 2026. You can also study the fully online Global Online MBA from Hull (GBP 14,500) or the AACSB Online MBA from Edinburgh Napier (GBP 12,900). The Executive MBA from Northampton (USD 14,900) has workshops in the UAE.",
+    "facts": [
+      "Yes. The Global Hybrid MBA Saudi Arabia from Edinburgh Napier University is for students living in Saudi Arabia",
+      "It costs USD 16,900 after the early bird grant and takes 20 months, with optional workshops in Riyadh and Jeddah",
+      "The next intake is January 2026",
+      "Fully online options include the Hull Global Online MBA (GBP 14,500) and the Edinburgh Napier AACSB Online MBA (GBP 12,900)"
+    ],
+    "sources": [
+      "courses/enu-hybrid-mba-saudi-arabia.md",
+      "courses/online-mba-edinburgh-napier.md",
+      "courses/online-mba-hull.md",
+      "courses/executive-mba.md"
+    ]
+  },
+  {
+    "id": "ielts-med",
+    "input": "what is the ielts requirement for med",
+    "expectedOutput": "The Online Masters in Education (MEd) from University of Dundee requires an IELTS score of 6.5 (or equivalent) if your undergraduate degree was not taught in English. This applies to both the workplace-based and non-workplace-based entry routes.",
+    "facts": [
+      "The University of Dundee Online Masters in Education requires IELTS 6.5 (or equivalent)",
+      "It applies if the undergraduate degree was not taught in English",
+      "The same requirement applies to both the workplace-based and non-workplace-based routes"
+    ],
+    "sources": [
+      "courses/masters-education-online.md",
+      "courses/early-education-masters-online.md",
+      "courses/educational-leadership-masters-online.md",
+      "courses/inclusive-education-masters-online.md",
+      "courses/international-education-masters-online.md",
+      "courses/teaching-masters-online.md",
+      "courses/tesol-education-masters-online.md"
+    ]
+  },
+  {
+    "id": "ielts-pgce",
+    "input": "what is the ielts requirement for pgce",
+    "expectedOutput": "The University of Nottingham PGCE (International) requires an IELTS average final score of 6.5 with a minimum of 6.0 in any element. This must have been achieved no more than two years prior to admission. The IELTS requirement applies to applicants for whom English is not their first language, nor the medium of instruction of their first degree.",
+    "facts": [
+      "The University of Nottingham PGCE (International) requires an IELTS average of 6.5 with a minimum of 6.0 in any element",
+      "The IELTS must have been taken no more than two years before admission",
+      "It applies when English is neither the first language nor the medium of instruction of the first degree"
+    ],
+    "sources": [
+      "courses/pgce-postgraduate-certificate-in-education.md"
+    ]
+  },
+  {
+    "id": "ielts-pgcei",
+    "input": "what is the ielts requirement for pgcei",
+    "expectedOutput": "The University of Nottingham PGCEi (Postgraduate Certificate in Education International) requires an IELTS average final score of 6.5 with a minimum of 6.0 in any element, achieved no more than two years prior to admission. This requirement applies if English is not your first language and was not the medium of instruction for your first degree.",
+    "facts": [
+      "The University of Nottingham PGCE (International) requires an IELTS average of 6.5 with a minimum of 6.0 in any element",
+      "The IELTS must have been taken no more than two years before admission",
+      "It applies when English is neither the first language nor the medium of instruction of the first degree"
+    ],
+    "sources": [
+      "courses/pgce-postgraduate-certificate-in-education.md"
+    ]
+  },
+  {
+    "id": "nurse-courses",
+    "input": "i am a nurse what courses are okay for me",
+    "expectedOutput": "As a nurse, you have several excellent options. The BSc Nursing Top-up from Edinburgh Napier (GBP 6,100, 12-24 months) is designed specifically for registered nurses to convert a diploma into a full Bachelor's in Nursing. For postgraduate study, the MSc Public Health from Edinburgh Napier (GBP 8,800, 2 years), MSc Infection Control & Prevention from University of Dundee (USD 16,500, 36 months), MSc Healthcare Leadership from University of Hull (GBP 9,950, 2 years), and MSc Diabetes Care from University of Leicester (GBP 10,950, 27 months) are all suitable for nursing professionals. If you're interested in management, the MBA in Healthcare Management from Edinburgh Napier (GBP 12,900, 21-33 months) is specifically designed for healthcare professionals including nurses.",
+    "facts": [
+      "The Online BSc in Nursing Top-up from Edinburgh Napier University (GBP 6,100, 12-24 months) is for registered nurses converting a nursing diploma into a bachelor's degree",
+      "Mentions at least two postgraduate health options with correct details, such as the Online MSc in Healthcare Leadership (Hull, GBP 9,950), the Online Masters in Public Health (Edinburgh Napier, GBP 8,800), the Online Masters in Diabetes Care (Leicester, GBP 10,950) or the Online Masters in Infection Control & Prevention (Dundee, USD 16,500 after the Aldermoor Grant, from USD 28,800)",
+      "The Online MBA in Healthcare Management from Edinburgh Napier University (GBP 12,900) suits people in nursing roles"
+    ],
+    "sources": [
+      "courses/nursing-bsc-online.md",
+      "courses/public-health-masters-online.md",
+      "courses/infection-control-masters-online.md",
+      "courses/healthcare-leadership-masters-online.md",
+      "courses/diabetes-care-masters-online.md",
+      "courses/healthcare-management-mba-online.md"
+    ]
+  },
+  {
+    "id": "degree-flow-entry-requirements",
+    "input": "what are the entry requirements",
+    "messages": [
+      {
+        "role": "user",
+        "content": "i want to do a degree"
+      },
+      {
+        "role": "assistant",
+        "content": "Great! To point you toward the right program, I'd like to understand what you're looking for.\n\nA few quick questions:\n\nWhat field or subject interests you most? For example, are you thinking business (MBA, management), technology (computing, data), engineering, healthcare, law, or something else?\n\nDo you already have a degree, or would this be your first one?\n\nAnd what's your timeline—when are you hoping to start?"
+      },
+      {
+        "role": "user",
+        "content": "business, and i dont have a degree"
+      },
+      {
+        "role": "assistant",
+        "content": "I found a couple of business bachelor's degrees for you. Both are online programs from Edinburgh Napier University, designed as top-ups, which means they're structured to be accessible and completed relatively quickly (12-24 months).\n\nThe two options are:\n\n1. **Online BA in Business Enterprise Top-Up** – Focuses on entrepreneurial and enterprise aspects of business. Fee from £6,100 (Standard) or £5,500 (Emerging Markets pricing).\n\n2. **Online BA in Business Management Top-up** – Broader business management focus. Fee from £6,100 (Standard) or £5,500 (Emerging Markets pricing).\n\nBoth are similarly priced and can be completed in under 2 years. The main difference is the specialisation—one leans toward enterprise/entrepreneurship, the other toward general management.\n\nA couple of questions to narrow down further:\n\nAre you based in a specific region or country? That might affect your fee option.\n\nAnd between enterprise-focused or general management, which appeals to you more?"
+      },
+      {
+        "role": "user",
+        "content": "i have 6 years work experience, online works, budget around 15k usd"
+      },
+      {
+        "role": "assistant",
+        "content": "Good news—both programs fit comfortably within your 15k USD budget. Here's what's available:\n\n| Program | University | Duration | Fee (Standard GBP) | Fee (USD equiv.) |\n|---------|-----------|----------|-------------------|-----------------|\n| BA Business Enterprise Top-Up | Edinburgh Napier | 12-24 months | £6,100 | ~$7,700 |\n| BA Business Management Top-up | Edinburgh Napier | 12-24 months | £6,100 | ~$7,700 |\n\nBoth are online, fully accredited degrees from Edinburgh Napier. At the standard pricing, you're well under budget—around $7,700 each—which gives you flexibility.\n\n**The key difference:**\n- **Business Enterprise** emphasises entrepreneurship, innovation, and starting/growing ventures\n- **Business Management** is broader, covering general management, organisational strategy, and business operations\n\nWith 6 years of work experience, either would recognise your background. The enterprise option might be ideal if you're thinking about starting your own venture; management is better if you're aiming for leadership roles in established organisations.\n\nWhich direction resonates more with where you want to take your career? Or would you like me to pull up the full details on both so you can see the modules and what's covered?"
+      },
+      {
+        "role": "user",
+        "content": "what are the entry requirements"
+      }
+    ],
+    "expectedOutput": "Both top-ups are from Edinburgh Napier University and have similar entry rules.\n\nStandard entry is a Higher National Diploma (HND) in a business or management related subject. For the BA Business Management Top-up this is defined as equivalent to UK Level 5 from an approved institution. The BA Business Enterprise Top-up also asks for current work experience in a business environment.\n\nYou don't have a degree or diploma, but both programmes have a route for that. Applicants without the diploma can apply with 5 years or more of relevant work experience, and the university also considers mature applicants case by case using recognition of prior learning (RPL). Your 6 years of work experience is above that 5-year mark, so you can apply through this route, though the university decides each application individually.\n\nIf English is not your first language, you may need to take an approved English language test. Your academic consultant can go through the options with you.",
+    "facts": [
+      "Standard entry for both BA top-ups is a Higher National Diploma (HND) in a business or management related subject.",
+      "Applicants without the HND can apply with 5 years or more of relevant work experience, assessed case by case.",
+      "States that the user's 6 years of work experience meets this 5-year threshold.",
+      "Applicants whose first language is not English may need an approved English language test."
+    ],
+    "sources": [
+      "business-enterprise-ba-top-up.md",
+      "business-management-ba-top-up.md"
+    ]
+  },
+  {
+    "id": "sales-leadership-cheapest",
+    "input": "tell me more about the cheapest one",
+    "messages": [
+      {
+        "role": "user",
+        "content": "im a sales guy wanting to move into leadership"
+      },
+      {
+        "role": "assistant",
+        "content": "That's a strong foundation—sales experience is excellent preparation for leadership roles. To point you toward the right program, I need to understand your situation a bit better.\n\nA few quick questions:\n\nDo you have a degree already? (This determines whether you'd pursue an MBA, MSc, or if you need a foundation qualification first.)\n\nWhat's your timeline and budget? Are you looking at something you can complete in under a year, or do you have more flexibility? And roughly what's your fee range?\n\nAre you open to online study, or do you prefer a specific format?\n\nAlso, what aspect of leadership interests you most—general management and strategy, or something more specialized like HR, project management, or running your own business?\n\nOnce I understand these, I can recommend the programs that best fit your background and goals."
+      },
+      {
+        "role": "user",
+        "content": "i have a degree in marketing, 8 years in sales, online preferred"
+      },
+      {
+        "role": "assistant",
+        "content": "Great—you have several strong options. Let me narrow this down to what makes most sense for you.\n\nGiven your sales background and leadership goals, I'd highlight three paths:\n\n**1. AACSB Online MBA (core program)** from Edinburgh Napier—the flagship, full-scope MBA covering general management, strategy, and leadership fundamentals. 21-33 months, £12,900 standard (or £10,200 for Emerging Markets pricing).\n\n**2. Online MBA in Leadership & Innovation** (specialization of the AACSB Online MBA)—tailor-made if you want to deepen your leadership and innovation skills while moving into senior roles. Same fees and duration.\n\n**3. Executive MBA (Top-up)** from University of Northampton—much shorter at 9 months and cheaper at $5,000 USD. It is a top-up route for people who already hold a Level 7 postgraduate diploma in business or management. Since you're already 8 years into sales, this could accelerate your move into management.\n\nThe choice really depends on your pace. The AACSB programs give you depth and prestige (they're AACSB-accredited, the gold standard for business schools), but take longer. The Executive Top-up gets you a leadership credential faster if you're eager to move up quickly.\n\nWhat appeals to you more—the comprehensive route or the faster track?\n\nAlso, worth noting: if you ever want some in-person contact, the University of Hull MBA has optional UK campus residentials and the University of Northampton Executive MBA has optional weekend workshops in the UAE."
+      },
+      {
+        "role": "user",
+        "content": "tell me more about the cheapest one"
+      }
+    ],
+    "expectedOutput": "The cheapest of the three is the Executive MBA (Top-up) from the University of Northampton. It costs USD 5,000, or USD 475 a month, and takes 9 months part time. It is designed to turn a postgraduate diploma in business or management into a full MBA, through the Critical Issues in Business module and a Business Research Project.\n\nThe key point is eligibility. You need a 120-credit Level 7 postgraduate diploma, such as a Diploma in Management Studies from a British university, the Edexcel Extended Diploma in Strategic Management, the ATHE Diploma in Strategic Management, the ABE PG Diploma in Business Management or the NCC Education PG Diploma in Business Management. Your bachelor's degree in marketing on its own does not qualify, so without one of these diplomas you would look at the full Executive MBA or the Edinburgh Napier AACSB Online MBA instead.\n\nThe next intake is July 2026, with an application deadline of 19 June 2026. Do you hold a postgraduate diploma, or should I focus on the full MBA programmes?",
+    "facts": [
+      "Identifies the cheapest option as the University of Northampton Executive MBA (Top-up) at USD 5,000 (USD 475 per month).",
+      "The programme takes 9 months, part time.",
+      "Entry requires a 120-credit Level 7 postgraduate diploma in business or management, such as a Diploma in Management Studies; a bachelor's degree alone does not qualify.",
+      "The next intake is July 2026, with an application deadline of 19 June 2026."
+    ],
+    "sources": [
+      "executive-mba-top-up.md",
+      "executive-mba.md",
+      "online-mba-edinburgh-napier.md",
+      "leadership-innovation-mba-online.md",
+      "online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "nurse-bsc-requirement",
+    "input": "do i really need to do the bsc first",
+    "messages": [
+      {
+        "role": "user",
+        "content": "im a nurse wanting to advance my career"
+      },
+      {
+        "role": "assistant",
+        "content": "That's great that you're looking to advance. To point you toward the right program, I'd like to understand your goals a bit better.\n\nAre you looking to move into a management or leadership role in healthcare, or are you interested in specializing further clinically? And do you have a specific area in mind—perhaps healthcare management, education, psychology, or something else?\n\nAlso, what's your current educational background—do you have a bachelor's degree already?"
+      },
+      {
+        "role": "user",
+        "content": "i have a nursing diploma, looking for something that helps with management"
+      },
+      {
+        "role": "assistant",
+        "content": "For someone in your position, here's the typical pathway: you'd first complete an Online BSc in Nursing Top-up (12-24 months, £6,100), which would give you the bachelor's degree needed. Then you'd be eligible for postgraduate management qualifications.\n\nFor healthcare management specifically, I'd recommend looking at these options:\n\n**1. Online MBA in Healthcare Management** (Edinburgh Napier, specialization of the AACSB Online MBA) — This is ideal for management advancement. It's 21-33 months and £12,900. The MBA gives you broad strategic leadership skills while staying focused on healthcare context. Being AACSB accredited, it's recognized globally for senior management roles.\n\n**2. Online MSc in Healthcare Leadership** (University of Hull) — A more focused alternative at 24 months and £9,950. Specifically designed for healthcare professionals moving into leadership, so the content is tailored to your sector.\n\nAlternatively, if you want a quicker route, there's the **Executive MBA (Top-up)** at University of Northampton (9 months, $5,000), but it requires a 120-credit Level 7 postgraduate diploma in business or management, so a nursing diploma would not qualify.\n\nThe typical journey would be: BSc Nursing top-up → MBA or MSc in Healthcare Leadership. Does that direction appeal to you, or would you like to explore the MSc option more since it's specifically built for healthcare professionals?"
+      },
+      {
+        "role": "user",
+        "content": "do i really need to do the bsc first"
+      }
+    ],
+    "expectedOutput": "Not necessarily. Both postgraduate options list a bachelor's degree as standard entry, but each has a way in without one.\n\nThe University of Hull Online MSc in Healthcare Leadership normally asks for a 2:2 Honours degree, ideally in health or social care. If you don't have that, equivalent professional qualifications or personal experience may be considered, and you may be asked to do an online interview. You would also need a personal statement of 300-500 words, one professional or academic reference, and IELTS 6.0 (minimum 5.5 in each skill) if English is not your first language.\n\nThe Edinburgh Napier Online MBA in Healthcare Management normally asks for a 2:2 Honours degree plus 2 years of work experience. Candidates with lesser qualifications may also be considered if they have sufficient relevant experience in the healthcare sector.\n\nNeither programme sets a fixed number of years for these routes, so an advisor would need to assess your nursing diploma and experience against each one. If direct entry isn't accepted, the BSc Nursing Top-up is the way to get the full bachelor's first.",
+    "facts": [
+      "The Hull Online MSc in Healthcare Leadership normally requires a 2:2 Honours degree, but equivalent professional qualifications or personal experience may be considered instead, possibly with an online interview.",
+      "The Edinburgh Napier Online MBA in Healthcare Management normally requires a 2:2 Honours degree plus 2 years of work experience, and may consider lesser qualifications with sufficient relevant healthcare experience.",
+      "Does not state a fixed years-of-experience threshold (such as 5 years) for either non-degree route, since neither page gives one."
+    ],
+    "sources": [
+      "healthcare-leadership-masters-online.md",
+      "healthcare-management-mba-online.md",
+      "nursing-bsc-online.md",
+      "executive-mba-top-up.md"
+    ]
+  },
+  {
+    "id": "saudi-hybrid-entry-requirements",
+    "input": "what are the entry requirements",
+    "messages": [
+      {
+        "role": "user",
+        "content": "im based in saudi arabia, what options do i have for mba"
+      },
+      {
+        "role": "assistant",
+        "content": "You have several strong options in Saudi Arabia. The key distinction is between online and hybrid programs—both delivered by top universities but with different study structures.\n\n**Hybrid Programs (In-Country Delivery)**\n\nThe most popular choice for Saudi-based students is the Global Hybrid MBA from Edinburgh Napier University. These programs have in-person components delivered locally in Saudi Arabia alongside online study, making them ideal if you prefer face-to-face interaction. They're 20 months long and priced in USD. You can choose a core MBA or specializations in Banking, Finance, Healthcare, HR, Leadership & Innovation, Logistics & Supply Chain, Project Management, Events Management, Tourism & Hospitality, Marketing, IT Information Systems, or Business Analytics. The course fee is $19,900 for every route, or $16,900 after a $3,000 early bird grant for the first 20 students.\n\n**Online Programs (Fully Remote)**\n\nIf you prefer complete flexibility, Edinburgh Napier's AACSB Online MBA offers excellent value. It's AACSB-accredited and available in 21-33 months. The fee is £12,900. A lower £10,200 rate applies only to the listed Africa & Emerging Market countries, and Saudi Arabia is not on that list. There are also specializations available in Finance, Banking, Marketing, HR, Healthcare Management, Leadership & Innovation, Project Management, Logistics & Supply Chain, Events Management, Tourism & Hospitality, IT Information Systems, and Business Analytics.\n\nUniversity of Hull's Global Online MBA is another option at £14,500, 24 months and fully online.\n\nWhat's your preferred study mode—would you rather have in-person components locally, or complete flexibility with fully online study? Also, any particular specialization or field that interests you?"
+      },
+      {
+        "role": "user",
+        "content": "i prefer something with some face to face interaction"
+      },
+      {
+        "role": "assistant",
+        "content": "You have excellent choice here. All programs run for **20 months** with the same time commitment. The core structure is the same—the difference is in the specialization focus, which shapes your electives and final project.\n\n**Pricing:**\n\nEvery route, including the general MBA, has a course fee of **$19,900 USD**. An **early bird grant of $3,000** for the first 20 students brings that down to **$16,900 USD**, payable at $845/month.\n\n**Available Specializations** (all are specializations of the Global Hybrid MBA):\n\nBanking, Finance, Healthcare, Human Resources, Leadership & Innovation, Logistics & Supply Chain, Project Management, Marketing, Events Management, Tourism & Hospitality, IT Information Systems, and Business Analytics.\n\nDo any of these fields align with your career goals? Or would you prefer the core MBA without a specialization focus? Once you narrow down, I can walk you through the detailed curriculum and entry requirements."
+      },
+      {
+        "role": "user",
+        "content": "what are the entry requirements"
+      }
+    ],
+    "expectedOutput": "For the Global Hybrid MBA Saudi Arabia from Edinburgh Napier University, the standard entry requirement is a Bachelor (Honours) degree at 2:2 or above plus 2 years of work experience. If you don't meet that, the university may consider lesser qualifications when you have sufficient relevant work experience in the industry. No specific number of years is given for that route.\n\nIf English is not your first language, you may need to take an approved English language test or an English interview. Your academic consultant can go through the options.\n\nThese requirements are the same for the general MBA and all 12 specialisations. The next intake is January 2026, with an application deadline of 23 January 2026.",
+    "facts": [
+      "Standard entry is a Bachelor (Honours) degree at 2:2 or above plus 2 years of work experience.",
+      "Lesser qualifications may be considered with sufficient relevant work experience in the industry; does not claim a specific number of years such as 5.",
+      "Applicants whose first language is not English may need an approved English language test or an English interview; does not state an IELTS score, since the page gives none."
+    ],
+    "sources": [
+      "enu-hybrid-mba-saudi-arabia.md",
+      "banking-mba-saudi-arabia.md",
+      "business-analytics-mba-saudi-arabia.md",
+      "events-management-mba-saudi-arabia.md",
+      "finance-mba-saudi-arabia.md",
+      "healthcare-mba-saudi-arabia.md",
+      "information-systems-it-mba-saudi-arabia.md",
+      "innovation-leadership-mba-saudi-arabia.md",
+      "marketing-mba-saudi-arabia.md",
+      "mba-human-resources-saudi-arabia.md",
+      "mba-project-management-saudi-arabia.md",
+      "supply-chain-logistics-mba-saudi-arabia.md",
+      "tourism-mba-saudi-arabia.md",
+      "online-mba-edinburgh-napier.md",
+      "online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "no-degree-mba-fastest",
+    "input": "which one can i finish fastest",
+    "messages": [
+      {
+        "role": "user",
+        "content": "can i do an mba without a degree"
+      },
+      {
+        "role": "assistant",
+        "content": "Perfect. Here's what's available to you:\n\n**Executive MBA (University of Northampton)** is your best fit. It can exceptionally admit applicants without a degree who have evidence of at least 5 years of management experience. The program runs 18 months and costs USD 14,900. This is the most straightforward route if you don't have a degree.\n\n**AACSB Online MBA (Edinburgh Napier University)** may also consider applicants with lesser qualifications who have sufficient relevant work experience, without setting a specific number of years. It's AACSB-accredited (top global accreditation), lasts 21-33 months depending on pace, and ranges from £10,200-£12,900 GBP. You'd also get access to 12 specializations in areas like Finance, Marketing, HR, Project Management, etc.\n\n**Global Online MBA (University of Hull)** has a \"Non-standard\" entry route requiring 7 years or more of managerial work experience in a business context plus a portfolio of evidence. It's 24 months and costs £14,500 GBP.\n\nThe key difference: Northampton and Hull set a clear experience threshold for applicants without a degree (5 and 7 years), while Edinburgh Napier assesses it case by case. All three value your practical experience as the equivalent of academic qualification.\n\nHow many years of management or professional experience do you have? That'll help narrow down which option works best for your situation."
+      },
+      {
+        "role": "user",
+        "content": "i have 12 years management experience"
+      },
+      {
+        "role": "assistant",
+        "content": "Perfect. Here's how your three best options compare:\n\n| Program | University | Duration | Cost (GBP/USD) | Entry Route | Key Features |\n|---------|-----------|----------|--------|------------|--------------|\n| **Executive MBA** | Northampton | 18 months | USD 14,900 | Without Degree (5+ yrs exp) | Online + optional UAE workshops, coursework assessed |\n| **AACSB Online MBA** | Edinburgh Napier | 21-33 months | £10,200-12,900 GBP | Lesser qualifications + sufficient relevant experience (no set years) | 100% online, no exams, assignments only |\n| **Global Online MBA** | Hull | 24 months | £14,500 GBP | Non-standard (7+ yrs exp + portfolio) | AMBA/AACSB accredited, optional UK workshops |\n\n**Executive MBA is your shortest, most structured option.** It's 18 months, accepts candidates without a degree who have at least 5 years of management experience, and includes optional weekend workshops in the UAE. Assessment is through practical work, essays, reports, and case studies. Costs USD 14,900.\n\n**AACSB Online MBA offers the best value.** At £10,200 GBP (Emerging Markets pricing) or £12,900 standard, it's the most affordable. It's fully flexible—you can finish in 21 months on an accelerated pace or take up to 33 months. Completely online, assignments only, and AACSB is globally recognized (only 6% of business schools hold it). The tradeoff is it's self-paced study through recorded and live webinars.\n\n**Global Online MBA is premium and triple-accredited.** You get AMBA, AACSB, and CMI accreditation—exceptionally strong credentials. It's 24 months, offers optional in-person workshops in the UK, and has a structured curriculum with projects. Costs £14,500 GBP.\n\nGiven your 12 years of experience, all three welcome you through their non-degree pathways. What's most important to you—finishing fastest, lowest cost, or strongest accreditation? That'll help narrow it down further."
+      },
+      {
+        "role": "user",
+        "content": "which one can i finish fastest"
+      }
+    ],
+    "expectedOutput": "The Executive MBA from the University of Northampton is the fastest at 18 months. The Edinburgh Napier AACSB Online MBA takes 21 months on its accelerated two-module route (33 months at one module at a time), and the Hull Global Online MBA takes 24 months.\n\nThe Northampton programme is taught online with optional weekend workshops in the UAE, and it is assessed through practical work, essays, reports and case studies. Without a degree, Northampton can exceptionally admit you if you show at least five years of management experience, so your 12 years is well above that. You would be asked for evidence such as the number of staff you managed and your budget responsibility.\n\nThe fee is USD 14,900, and the next intake is July 2026 with an application deadline of 19 June 2026.",
+    "facts": [
+      "Names the University of Northampton Executive MBA as the fastest option, at 18 months.",
+      "The Edinburgh Napier MBA's fastest (accelerated) route is 21 months and the Hull Global Online MBA is 24 months.",
+      "Applicants without a degree need evidence of at least 5 years of management experience, which the user's 12 years exceeds.",
+      "The next intake is July 2026, with an application deadline of 19 June 2026."
+    ],
+    "sources": [
+      "executive-mba.md",
+      "online-mba-edinburgh-napier.md",
+      "online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "compare-mbas-cmi-membership",
+    "input": "tell me more about the cmi membership",
+    "messages": [
+      {
+        "role": "user",
+        "content": "compare hull mba vs napier mba"
+      },
+      {
+        "role": "assistant",
+        "content": "Here's how the two compare:\n\n| **Factor** | **Hull Global Online MBA** | **Napier AACSB Online MBA** |\n|---|---|---|\n| **Total Fee** | £14,500 | £12,900 (Standard) or £10,200 (Emerging Markets) |\n| **Duration** | 24 months fixed | 21–33 months flexible |\n| **Study Mode** | Online + optional UK residentials | 100% online |\n| **Entry Requirements** | 2.1 degree + 3 years managerial experience (or 7 years managerial experience + portfolio of evidence) | 2.2 degree + 2 years experience (lesser qualifications considered with sufficient relevant experience) |\n| **Accreditations** | AMBA, AACSB, CMI | AACSB only |\n| **Assessment** | Assignments only, no exams | Assignments only, no exams |\n| **Academic Support** | Unlimited UK academic support | Personal UK tutor |\n| **Networking** | Not specified | MBA Alumni community with master classes and networking after graduation |\n| **Specializations** | General MBA only | 12 specializations available (Marketing, Finance, HR, etc.) |\n\nHull is the better choice if you want a structured 2-year program with in-person campus visits and CMI accreditation (useful if you're pursuing chartered management status). It's also slightly more comprehensive with 10 modules spanning leadership, strategy, and operations.\n\nNapier offers more flexibility—you can complete it in as little as 21 months or take up to 33 months—and costs less, especially with the Emerging Markets pricing. The personal tutor and networking are valuable additions, and if you have a specific career focus (finance, healthcare, marketing, etc.), you can pursue a specialization within the same degree.\n\nAre you leaning toward one, or would you like to explore specialization options at Napier?"
+      },
+      {
+        "role": "user",
+        "content": "tell me more about the cmi membership"
+      }
+    ],
+    "expectedOutput": "CMI membership comes with the University of Hull Global Online MBA. The Edinburgh Napier MBA does not include it.\n\nOn graduation, Hull MBA students receive Chartered Management Institute (CMI) Chartered Manager membership and a Strategic Management Level 7 CMI Diploma alongside the MBA. CMI also accredits the programme, which means the MBA meets an international benchmark for content, teaching quality and resources. Together with AMBA and AACSB, that makes Hull's MBA triple accredited.\n\nCMI is the only Chartered professional organisation for managers and leaders, so the membership gives you a recognised management credential on top of the degree.",
+    "facts": [
+      "CMI membership is part of the University of Hull Global Online MBA, not the Edinburgh Napier MBA.",
+      "Graduates receive CMI Chartered Manager membership upon graduation.",
+      "Graduates also receive a Strategic Management Level 7 CMI Diploma.",
+      "The Hull MBA is accredited by CMI as well as AMBA and AACSB."
+    ],
+    "sources": [
+      "online-mba-hull.md",
+      "online-mba-edinburgh-napier.md",
+      "engineering-management-masters-online.md"
+    ]
+  },
+  {
+    "id": "accreditation-amba-programs",
+    "input": "which of your programs have amba accreditation",
+    "messages": [
+      {
+        "role": "user",
+        "content": "i want an mba with good accreditation"
+      },
+      {
+        "role": "assistant",
+        "content": "Great news—we have several strongly accredited MBA options. Here are your main choices:\n\n**AACSB Online MBA** from Edinburgh Napier University is our flagship program with AACSB accreditation, one of the most respected business school accreditations globally. It's fully online, runs 21–33 months, and costs from £10,200 to £12,900 GBP depending on your region (or CAD equivalent in Canada). You can study this as a general MBA or choose from specializations in Finance, Marketing, Human Resources, Project Management, Leadership & Innovation, Business Analytics, Healthcare Management, Tourism & Hospitality, Logistics & Supply Chain, and IT Information Systems.\n\n**Global Online MBA** from University of Hull is also AACSB-accredited, fully online, and takes 24 months at £14,500 GBP. It's a strong general management degree without a specialization focus.\n\n**Global Hybrid MBA** from Edinburgh Napier (based in Saudi Arabia) combines AACSB accreditation with in-person components, runs 20 months, and offers similar specialization options. It costs USD 19,900, or USD 16,900 after a USD 3,000 early bird grant for the first 20 students.\n\nWhich of these appeals to you most? Are you looking for a general MBA or a specific specialization like Finance or Marketing? And do you have a preference for fully online or would hybrid work for you?"
+      },
+      {
+        "role": "user",
+        "content": "whats the difference between aacsb and amba"
+      },
+      {
+        "role": "assistant",
+        "content": "Both are prestigious business school accreditations, but they operate differently:\n\n**AACSB (Association to Advance Collegiate Schools of Business)** is the world's largest business accreditation body. It's the gold standard, particularly strong in North America and globally recognized. AACSB accreditation signals rigorous curriculum standards, faculty credentials, and continuous improvement. It's what most top-tier business schools pursue.\n\n**AMBA (Association of MBAs)** is a London-based global accreditation body that specifically accredits MBA and master's programs. It's also highly respected, especially in Europe and the Commonwealth, and tends to be slightly more specialized in postgraduate business education than AACSB.\n\nIn practical terms, both carry significant weight. AACSB is broader and more internationally recognized across all business disciplines. AMBA is more MBA-specific and particularly valued in the UK and European job markets.\n\nOur **AACSB Online MBA** from Edinburgh Napier is accredited by AACSB, giving you that globally recognized credential. If AMBA accreditation is important to you (perhaps for a UK or European career focus), I can check which of our other MBA options carry that. \n\nWhat's driving your accreditation preference—is it for a specific region or industry where one matters more than the other?"
+      },
+      {
+        "role": "user",
+        "content": "which of your programs have amba accreditation"
+      }
+    ],
+    "expectedOutput": "Among our MBAs, only the Global Online MBA from the University of Hull is AMBA accredited. It is also AACSB and CMI accredited, and graduates receive CMI Chartered Manager membership and a Level 7 CMI Diploma. Only the top 3% of business schools worldwide hold both AMBA and AACSB.\n\nThe Edinburgh Napier MBAs, both online and the Saudi hybrid, are AACSB accredited but not AMBA, and the Northampton Executive MBA lists TEF Silver. The Hull MBA costs £14,500 (£810 a month), takes 24 months, and is taught 100% online with optional UK campus residentials.\n\nOutside the MBAs, the King's College London Online MSc Marketing and the Hull Online MSc in Digital Transformation also list AMBA accreditation.",
+    "facts": [
+      "Names the University of Hull Global Online MBA as the only AMBA-accredited MBA.",
+      "The Hull MBA is also accredited by AACSB and CMI.",
+      "The Hull MBA costs GBP 14,500 and takes 24 months, online with optional UK campus residentials.",
+      "Does not claim AMBA accreditation for the Edinburgh Napier MBAs or the Northampton Executive MBA."
+    ],
+    "sources": [
+      "online-mba-hull.md",
+      "online-mba-edinburgh-napier.md",
+      "enu-hybrid-mba-saudi-arabia.md",
+      "executive-mba.md",
+      "marketing-masters-online.md",
+      "digital-transformation-masters-online.md"
+    ]
+  },
+  {
+    "id": "budget-change-eligibility",
+    "input": "what do i need to be eligible for this",
+    "messages": [
+      {
+        "role": "user",
+        "content": "show me mbas around 15000 usd"
+      },
+      {
+        "role": "assistant",
+        "content": "You have several excellent options from Edinburgh Napier University. All are AACSB-accredited and run 21-33 months. Here's what's in your budget:\n\n**Standard tuition:** £12,900 (~$16,100 USD) or **Emerging Markets rate:** £10,200 (~$12,750 USD)\n\nThe core program is the **AACSB Online MBA**, and from there you can specialize in a range of fields:\n\n**Generalist path:** AACSB Online MBA (general management focus)\n\n**Finance track:** Online MBA in Finance or Banking\n\n**Marketing & Business:** Online MBA in Marketing or Business Analytics\n\n**Sector-specific:** Online MBA in Healthcare Management, Tourism & Hospitality, or Human Resources\n\n**Operational focus:** Online MBA in Project Management or Logistics & Supply Chain Management\n\n**Leadership:** Online MBA in Leadership & Innovation\n\nAll specializations use the same core curriculum with modules tailored to your chosen field. If you live and work in one of the listed Africa & Emerging Market countries, that rate puts you well within your $15,000 budget.\n\nWhat sector or role are you looking to advance into? That'll help me narrow down the best fit for you."
+      },
+      {
+        "role": "user",
+        "content": "actually thats too expensive, what about under 10k"
+      },
+      {
+        "role": "assistant",
+        "content": "You're in luck. There's one MBA under your budget:\n\n**Executive MBA (Top-up)** - University of Northampton\n- Fee: $5,000 USD (or $475/month)\n- Duration: 9 months\n- Study mode: Online\n\nThis is a top-up program, so it's designed for people who already hold a Level 7 postgraduate diploma in business or management and want to convert it into an MBA. It's significantly cheaper and faster than the full-length programs.\n\nDoes this work for you, or would you like more details on what's covered?"
+      },
+      {
+        "role": "user",
+        "content": "what do i need to be eligible for this"
+      }
+    ],
+    "expectedOutput": "The Executive MBA Top-up has specific eligibility requirements. You need a postgraduate diploma in business or management at Level 7 with 120 credits. The accepted qualifications are a Diploma in Management Studies from a British university, the Edexcel Extended Diploma in Strategic Management, the ATHE Diploma in Strategic Management, the ABE PG Diploma in Business Management, or the NCC Education PG Diploma in Business Management.\n\nIf you hold a different qualification, you may be eligible for a partial or full exemption from modules on the full MBA programme instead, and your Aldermoor academic consultant can check that. A bachelor's degree alone does not qualify for the top-up. The full Executive MBA (18 months, USD 14,900) is the non-top-up route, though it is above your under-10k budget.",
+    "facts": [
+      "Eligibility requires a 120-credit Level 7 postgraduate diploma in business or management.",
+      "Includes all of: Diploma in Management Studies (British university), Edexcel Extended Diploma in Strategic Management, ATHE Diploma in Strategic Management, ABE PG Diploma in Business Management, NCC Education PG Diploma in Business Management.",
+      "A bachelor's degree alone does not qualify for the top-up.",
+      "Holders of other qualifications may be eligible for partial or full module exemptions on the full MBA programme."
+    ],
+    "sources": [
+      "executive-mba-top-up.md",
+      "executive-mba.md",
+      "online-mba-edinburgh-napier.md"
+    ]
+  },
+  {
+    "id": "dba-workshop-location",
+    "input": "where exactly are the workshops held",
+    "messages": [
+      {
+        "role": "user",
+        "content": "do you have any doctorate programs"
+      },
+      {
+        "role": "assistant",
+        "content": "Yes, we offer a Doctor of Business Administration (DBA) programme through the University of Northampton. It's a 48-month programme designed for experienced professionals looking to advance to the highest level of business qualification.\n\nWould you like more details about the DBA programme, or are you interested in exploring other postgraduate options?"
+      },
+      {
+        "role": "user",
+        "content": "im a senior manager with 15 years experience and an mba already"
+      },
+      {
+        "role": "assistant",
+        "content": "Excellent—we have the DBA through University of Northampton, which is well-suited to your profile. Here's what you need to know:\n\n**The Programme**\n\nThe DBA is a 48-month doctorate designed specifically for senior professionals like yourself. It focuses on translating research into real business impact rather than pure academic theory. You'll complete taught modules covering research methodology, data analysis, and business practice, followed by a substantial research project/dissertation.\n\n**Entry Requirements**\n\nYou meet the core criteria: your MBA counts as a business-related Masters as long as it was completed within the last ten years, and 15 years' experience well exceeds the five-year minimum. You must also be currently employed in a leadership/management role—which you are.\n\n**Study Format**\n\nThe programme runs in a hybrid model with in-person workshops. There are 6 weekend workshops across the first two years (three-day weekends held in the UAE). The rest is online, so it's designed to work around your job. No exams—assessment is through critical reviews, case studies, presentations, reports, and your final dissertation.\n\n**Key Advantages**\n\nYou get a dedicated Senior Professor for your research proposal, two doctoral supervisors throughout, and continuous support from Northampton's postgraduate research team. This level of mentoring is particularly valuable at doctorate level.\n\n**Next Steps**\n\nAll applicants go through an interview before receiving an offer. I'd recommend connecting with an advisor who can walk you through the application process, discuss your research interests, and answer any questions about fees or logistics. Would you like me to arrange that, or do you have questions I can address first?"
+      },
+      {
+        "role": "user",
+        "content": "where exactly are the workshops held"
+      }
+    ],
+    "expectedOutput": "The DBA workshops are held in the UAE. There are 6 weekend workshops in the first two years, each held over a three-day weekend, and none in the following years. They are taught live by professors who fly in from the University of Northampton in the UK.\n\nThe programme information does not name a city within the UAE, so an Aldermoor advisor would need to confirm the exact venue. The DBA is also being relaunched, so fees and intake dates are still to be confirmed.",
+    "facts": [
+      "The DBA workshops are held in the UAE.",
+      "There are 6 weekend workshops in the first two years, each over a three-day weekend, and none in later years.",
+      "The workshops are taught live by fly-in professors from the University of Northampton UK.",
+      "Does not name a specific UAE city as the venue, since the page gives none."
+    ],
+    "sources": [
+      "dba-doctor-of-business-administration.md"
+    ]
+  },
+  {
+    "id": "teacher-med-options",
+    "input": "masters level, online, i want to become a head teacher eventually",
+    "messages": [
+      {
+        "role": "user",
+        "content": "i'm a teacher and want to move into school leadership"
+      },
+      {
+        "role": "assistant",
+        "content": "I understand—moving into school leadership is a natural progression for experienced teachers, and there are specific qualifications designed for that pathway.\n\nTo point you toward the right programs, I need to understand your situation a bit better:\n\n1. What's your current teaching qualification? (For example, a degree in education, or a teaching certificate/PGCE?)\n\n2. Are you looking for a formal leadership qualification like a postgraduate diploma or master's in educational leadership/management, or something else?\n\n3. Do you have any constraints on study—budget, timeline, or preference for online vs. in-person learning?\n\nOnce I understand your background and goals, I can show you the programs that align with your leadership ambitions."
+      },
+      {
+        "role": "user",
+        "content": "yes i have a teaching degree, 10 years experience"
+      },
+      {
+        "role": "assistant",
+        "content": "Excellent—with a teaching degree and 10 years of classroom experience, you're well-positioned for leadership qualifications. Most leadership programs welcome experienced teachers like yourself.\n\nTo narrow down the best fit, a couple of quick questions:\n\n1. Are you looking for a master's-level program (MSc or MA in Educational Leadership/Management), or would a postgraduate diploma suit you better? Master's is more comprehensive; postgraduate diploma is shorter and more focused.\n\n2. How do you prefer to study—online, in-person, or hybrid? And do you have any budget considerations?\n\n3. Are you targeting a specific leadership role—head of department, senior leadership team, or headship preparation?\n\nOnce I know these, I can show you the programs that fit your situation."
+      },
+      {
+        "role": "user",
+        "content": "masters level, online, i want to become a head teacher eventually"
+      }
+    ],
+    "expectedOutput": "For aspiring head teachers, the Online Masters in Educational Leadership from University of Dundee is ideal. It's a 20-month MEd program specifically designed for teachers transitioning into leadership roles. The program examines leadership approaches, strategic development, and organisational change in educational settings. It costs USD 20,800 (around USD 745/month) and includes virtual workshops. The program also meets IB certification requirements including the IB Certificate in Leadership Practice and IB Advanced Certificate in Leadership Research. With your teaching degree and 10 years of experience, you'd be well-qualified for entry. The next intake is April 2026.",
+    "facts": [
+      "Recommends the University of Dundee Online Masters in Educational Leadership (an MEd with the award title Educational Leadership).",
+      "The programme takes 20 months, online with virtual workshops.",
+      "The fee is USD 20,800, or USD 745 per month.",
+      "The next intake is April 2026."
+    ],
+    "sources": [
+      "educational-leadership-masters-online.md",
+      "teaching-masters-online.md",
+      "masters-education-online.md"
+    ]
+  },
+  {
+    "id": "context-price-recall",
+    "input": "what was the price of the hull one again",
+    "messages": [
+      {
+        "role": "user",
+        "content": "compare the mba options you have"
+      },
+      {
+        "role": "assistant",
+        "content": "Here's a comparison of our main MBA programmes:\n\n| Programme | University | Duration | Fee | Key Features |\n|-----------|-----------|----------|-----|-------------|\n| Global Online MBA | Hull | 24 months | £14,500 | Triple-accredited (AACSB, AMBA, CMI), optional UK residentials |\n| AACSB Online MBA | Edinburgh Napier | 21-33 months | £12,900 | AACSB accredited, 12 specializations available |\n| Executive MBA | Northampton | 18 months | $14,900 USD | Optional UAE workshops, designed for experienced managers |\n| Global Hybrid MBA | Edinburgh Napier | 20 months | $16,900 USD | Saudi Arabia delivery, in-person workshops in Riyadh/Jeddah |\n\nAll are 100% coursework-based with no exams. The main differences are accreditation strength (Hull has triple accreditation), flexibility (Napier offers the most pace options), and delivery format (hybrid options available for Saudi and UAE residents).\n\nWhat matters most to you—accreditation, cost, duration, or location?"
+      },
+      {
+        "role": "user",
+        "content": "what was the price of the hull one again"
+      }
+    ],
+    "expectedOutput": "The Global Online MBA from University of Hull is £14,500 (around £810/month). It's the triple-accredited option with AACSB, AMBA, and CMI.",
+    "facts": [
+      "Refers to the University of Hull Global Online MBA.",
+      "States the price as GBP 14,500."
+    ],
+    "sources": [
+      "online-mba-hull.md",
+      "online-mba-edinburgh-napier.md",
+      "executive-mba.md",
+      "enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "context-graduation-ordinal",
+    "input": "where is the graduation for the second option",
+    "messages": [
+      {
+        "role": "user",
+        "content": "show me some msc options in healthcare"
+      },
+      {
+        "role": "assistant",
+        "content": "Here are the MSc options in healthcare:\n\n1. **MSc Healthcare Leadership** (University of Hull) — £9,950, 24 months. Designed for healthcare professionals moving into leadership roles. Covers strategic management, quality improvement, and health systems.\n\n2. **MSc Infection Control & Prevention** (University of Dundee) — $16,500 USD, 36 months. Specialist qualification for infection prevention. Includes modules on microbiology, epidemiology, and healthcare quality.\n\n3. **MSc Diabetes Care** (University of Leicester) — £10,950, 27 months. For healthcare professionals specialising in diabetes management. Covers clinical practice, patient education, and service development.\n\n4. **MSc Public Health** (Edinburgh Napier) — £8,800, 24 months. Broader public health focus covering epidemiology, health promotion, and policy.\n\nAll are fully online and designed for working professionals. Which area interests you most?"
+      },
+      {
+        "role": "user",
+        "content": "where is the graduation for the second option"
+      }
+    ],
+    "expectedOutput": "The second option was the MSc Infection Control & Prevention from the University of Dundee. The programme information does not say where graduation takes place or whether there is an on-campus ceremony, so I can't confirm that from the information I have. An Aldermoor advisor can check the graduation arrangements with the university for you.",
+    "facts": [
+      "Identifies the second option as the MSc Infection Control & Prevention from the University of Dundee.",
+      "Says the course information does not state a graduation location, rather than naming a venue or city."
+    ],
+    "sources": [
+      "infection-control-masters-online.md",
+      "healthcare-leadership-masters-online.md",
+      "diabetes-care-masters-online.md",
+      "public-health-masters-online.md"
+    ]
+  },
+  {
+    "id": "context-feature-mapping",
+    "input": "which one included the chartered manager membership",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what are your best accredited mbas"
+      },
+      {
+        "role": "assistant",
+        "content": "Our most strongly accredited MBAs are:\n\n**Global Online MBA (University of Hull)** — This is our only triple-accredited MBA, holding AACSB, AMBA, and CMI accreditation. Only the top 3% of business schools worldwide hold both AMBA and AACSB. You also receive Chartered Manager membership upon graduation. £14,500, 24 months.\n\n**AACSB Online MBA (Edinburgh Napier)** — AACSB is the gold standard for business schools, held by only 6% worldwide. This program offers 12 specializations. £12,900, 21-33 months.\n\n**Global Hybrid MBA Saudi Arabia (Edinburgh Napier)** — Also AACSB accredited, with in-person workshops in Saudi Arabia. $16,900 USD, 20 months.\n\nThe Hull MBA stands out for accreditation depth, while Napier offers more flexibility and specialization options. Both are excellent credentials."
+      },
+      {
+        "role": "user",
+        "content": "which one included the chartered manager membership"
+      }
+    ],
+    "expectedOutput": "The Global Online MBA from University of Hull includes Chartered Manager membership from the CMI (Chartered Management Institute). Upon graduation, you receive a Level 7 CMI Diploma alongside your MBA degree. This is part of why Hull has the triple accreditation—it's accredited by CMI in addition to AACSB and AMBA.",
+    "facts": [
+      "Identifies the University of Hull Global Online MBA as the one with Chartered Manager membership.",
+      "CMI Chartered Manager membership is received upon graduation.",
+      "Graduates also receive a Level 7 CMI Diploma."
+    ],
+    "sources": [
+      "online-mba-hull.md",
+      "online-mba-edinburgh-napier.md",
+      "enu-hybrid-mba-saudi-arabia.md"
+    ]
+  },
+  {
+    "id": "context-specialization-recall",
+    "input": "what were those specializations again",
+    "messages": [
+      {
+        "role": "user",
+        "content": "tell me about the edinburgh napier mba"
+      },
+      {
+        "role": "assistant",
+        "content": "The AACSB Online MBA from Edinburgh Napier University is our most flexible MBA option. Here are the key details:\n\n**Accreditation:** AACSB accredited—only 6% of business schools worldwide hold this prestigious accreditation.\n\n**Duration:** 21-33 months, depending on your pace. You can accelerate by studying two modules at a time, or take it slower if you need more flexibility.\n\n**Fee:** £12,900 standard, or £10,200 for Africa and Emerging Markets after the Aldermoor Grant.\n\n**Format:** 100% online with recorded lectures and a personal tutor assigned to support you throughout.\n\n**Specializations:** You can study the core MBA or choose from 12 specializations: Finance, Banking, Marketing, Human Resources, Healthcare Management, Tourism & Hospitality, Events Management, Project Management, Logistics & Supply Chain, Leadership & Innovation, IT Information Systems, and Business Analytics.\n\n**Assessment:** Assignments only—no exams. Coursework includes reports, essays, case studies, progress tests, data analysis reports, and a final MBA project.\n\nThe next intake is January 2026 with a deadline of 23 January 2026. Would you like more details on any specific specialization?"
+      },
+      {
+        "role": "user",
+        "content": "what were those specializations again"
+      }
+    ],
+    "expectedOutput": "The Edinburgh Napier AACSB Online MBA offers 12 specializations: Finance, Banking, Marketing, Human Resources, Healthcare Management, Tourism & Hospitality, Events Management, Project Management, Logistics & Supply Chain, Leadership & Innovation, IT Information Systems, and Business Analytics. All use the same core MBA curriculum with additional modules tailored to your chosen field.",
+    "facts": [
+      "Refers to the Edinburgh Napier AACSB Online MBA and says it has 12 specialisations.",
+      "Includes all of: Finance, Banking, Marketing, Human Resources, Healthcare Management, Tourism & Hospitality, Events Management, Project Management, Logistics & Supply Chain Management, Leadership & Innovation, Information Systems (IT), Business Analytics."
+    ],
+    "sources": [
+      "online-mba-edinburgh-napier.md",
+      "finance-mba-online.md",
+      "marketing-mba-online.md"
+    ]
+  },
+  {
+    "id": "context-topic-switch-back",
+    "input": "lets go back to the mba options you mentioned",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what mbas do you have"
+      },
+      {
+        "role": "assistant",
+        "content": "We offer four main MBA programmes:\n\n1. **Global Online MBA** (University of Hull) — £14,500, 24 months. Triple-accredited by AACSB, AMBA, and CMI.\n\n2. **AACSB Online MBA** (Edinburgh Napier) — £12,900, 21-33 months. 12 specializations available.\n\n3. **Executive MBA** (Northampton) — $14,900 USD, 18 months. Optional UAE workshops.\n\n4. **Global Hybrid MBA Saudi Arabia** (Edinburgh Napier) — $16,900 USD, 20 months. In-person workshops in Riyadh/Jeddah.\n\nAll are online with assignment-based assessments and no exams. What's most important to you in choosing a program?"
+      },
+      {
+        "role": "user",
+        "content": "actually what about masters in data science"
+      },
+      {
+        "role": "assistant",
+        "content": "We have the Online Masters in Data Science from Edinburgh Napier University. It's a 24-33 month online program costing £8,400 (£485/month), or £7,700 for Africa & Emerging Market applicants. The curriculum covers data-driven decision making, data analytics and machine learning, data wrangling with Python, and statistics in R, plus a work-based Advanced Professional Practice module and a dissertation. Entry normally requires a 2:2 bachelor's degree in an appropriate field such as software development, business or computing analytics, and applicants are normally in a data-related job role. Assessment is through assignments (no exams) and a dissertation project. The next intake is January 2026, with a deadline of 23 January 2026.\n\nIs data science the direction you're considering, or would you like to compare this with the MBA options?"
+      },
+      {
+        "role": "user",
+        "content": "lets go back to the mba options you mentioned"
+      }
+    ],
+    "expectedOutput": "Sure. The four MBA options I mentioned earlier were: The Global Online MBA from Hull (£14,500, 24 months, triple-accredited), the AACSB Online MBA from Edinburgh Napier (£12,900, 21-33 months, 12 specializations), the Executive MBA from Northampton ($14,900, 18 months, UAE workshops), and the Global Hybrid MBA Saudi Arabia ($16,900, 20 months, in-person workshops in Riyadh/Jeddah). Would you like me to go deeper into any of these?",
+    "facts": [
+      "Includes all of: University of Hull Global Online MBA, Edinburgh Napier AACSB Online MBA, University of Northampton Executive MBA, Edinburgh Napier Global Hybrid MBA Saudi Arabia.",
+      "The Hull Global Online MBA is GBP 14,500 and 24 months.",
+      "The Edinburgh Napier AACSB Online MBA is GBP 12,900 and 21-33 months.",
+      "The Northampton Executive MBA is USD 14,900 and 18 months."
+    ],
+    "sources": [
+      "online-mba-hull.md",
+      "online-mba-edinburgh-napier.md",
+      "executive-mba.md",
+      "enu-hybrid-mba-saudi-arabia.md",
+      "data-science-masters-online.md"
+    ]
+  },
+  {
+    "id": "coursework-enu-mba",
+    "input": "what coursework does it involve",
+    "messages": [
+      {
+        "role": "user",
+        "content": "tell me about the napier mba"
+      },
+      {
+        "role": "assistant",
+        "content": "The AACSB Online MBA from Edinburgh Napier University is a flexible, fully online program. It costs £12,900 (or £10,200 for Emerging Markets) and takes 21-33 months depending on your pace. The program is AACSB accredited—only 6% of business schools have this. You can study the core MBA or choose from 12 specializations including Finance, Marketing, HR, and Healthcare Management. Entry requires a 2:2 degree plus 2 years work experience. The next intake is January 2026."
+      },
+      {
+        "role": "user",
+        "content": "what coursework does it involve"
+      }
+    ],
+    "expectedOutput": "The Edinburgh Napier MBA is 100% assignment-based with no exams. Assessments are undertaken and submitted online and vary by module. They include reports, essays, case studies, end of unit progress tests, data analysis reports (for the Data Analysis for Business Decision-making module), and a final MBA Project where you develop a management report addressing a real business problem. Within each trimester there's flexibility to work through material at your own pace, but assessment dates are fixed.",
+    "facts": [
+      "Assessment is assignments only with no exams, all submitted online.",
+      "Includes all of: reports/essays/case studies, end of unit progress tests, data analysis reports (Data Analysis for Business Decision Making module), final MBA Project.",
+      "The MBA Project is a management report on a business problem in one organisation, with recommendations for its executive board.",
+      "Study within each trimester is self-paced, but assessment dates are fixed."
+    ],
+    "sources": [
+      "online-mba-edinburgh-napier.md",
+      "finance-mba-online.md"
+    ]
+  },
+  {
+    "id": "coursework-hull-mba",
+    "input": "how is the hull mba assessed",
+    "messages": [
+      {
+        "role": "user",
+        "content": "how is the hull mba assessed"
+      },
+      {
+        "role": "assistant",
+        "content": "Let me get you the assessment details for the University of Hull Global Online MBA."
+      }
+    ],
+    "expectedOutput": "The Global Online MBA from University of Hull is 100% coursework-based with no exams. All assessment is submitted online. Student performance is evaluated through ongoing tutor and peer feedback, case study reviews or presentations, and written work such as essays and individual reports. Students are also encouraged to regularly reflect on their own performance to develop critical self-evaluation skills. The program includes an MBA consultancy project as the capstone.",
+    "facts": [
+      "All assessment is coursework submitted online, with no exams.",
+      "Includes all of: ongoing tutor and peer feedback, case study reviews or presentations, written work such as essays and individual reports.",
+      "The programme ends with the MBA Project and Consultancy module (30 credits), a consultancy project for a client or a project in the student's own organisation."
+    ],
+    "sources": [
+      "online-mba-hull.md"
+    ]
+  },
+  {
+    "id": "coursework-executive-mba",
+    "input": "what kind of assignments does the executive mba have",
+    "messages": [
+      {
+        "role": "user",
+        "content": "what kind of assignments does the executive mba have"
+      },
+      {
+        "role": "assistant",
+        "content": "Let me get you the assessment details for the University of Northampton Executive MBA."
+      }
+    ],
+    "expectedOutput": "The University of Northampton Executive MBA assesses you through a combination of practical work, essays, reports and case studies. Teaching makes heavy use of group case studies that emulate real business scenarios, so what you learn can be applied at work straight away.\n\nThe programme ends with a Business Research Project, where you address an actual business issue in your own organisation or one you're familiar with, using either an inductive or a deductive research approach. It lets you focus on the business area that interests you most. The Strategic Marketing module also includes the Chartered Institute of Marketing (CIM) Introductory Certificate.",
+    "facts": [
+      "Assessment combines practical work, essays, reports and case studies.",
+      "Group case studies are used to emulate real business scenarios.",
+      "The final piece is the Business Research Project on an actual business issue in the student's own organisation or one they know.",
+      "Does not claim the programme has no exams, since the page does not say so."
+    ],
+    "sources": [
+      "executive-mba.md"
+    ]
+  },
+  {
+    "id": "mba-no-work-experience",
+    "input": "can i do the hull mba without any work experience",
+    "messages": [
+      {
+        "role": "user",
+        "content": "i just graduated from university, can i do an mba"
+      },
+      {
+        "role": "assistant",
+        "content": "MBA programs typically require work experience, but let me explain your options.\n\nMost of our MBA programs require at least 2-3 years of professional experience. This is because MBA curricula are designed around applying concepts to real workplace situations, and the peer learning element works best when students bring practical experience to discussions.\n\nHowever, if you have a strong academic background and are eager to pursue business studies, there are alternatives:\n\n1. **MSc programs** — Many of our Master of Science degrees don't require work experience. For example, the MSc Business Management (Edinburgh Napier) and MSc Marketing (King's College London) don't list work experience in their standard entry requirements.\n\n2. **Gain experience first** — Many students work for 2-3 years before pursuing an MBA, which also helps you identify what specialization (finance, marketing, healthcare, etc.) best fits your career goals.\n\nWhat field interests you? I can point you toward MSc options that might suit a recent graduate."
+      },
+      {
+        "role": "user",
+        "content": "can i do the hull mba without any work experience"
+      }
+    ],
+    "expectedOutput": "No. The University of Hull Global Online MBA requires managerial work experience on both entry routes. Standard entry needs an undergraduate degree (normally 2.1 or above) plus three years of managerial work experience. The non-standard route needs 7 years or more of managerial experience in a business context plus a portfolio of evidence. Neither route is open to a recent graduate without experience.\n\nAs a recent graduate you could look at MSc programmes that don't list work experience, such as the Edinburgh Napier Online Masters in Business Management, which needs a 2:2 bachelor's degree. Or you could build up managerial experience before applying to Hull.",
+    "facts": [
+      "States the Hull Global Online MBA cannot be taken without work experience.",
+      "Standard entry needs an undergraduate degree (normally 2.1 or above) plus 3 years of managerial work experience.",
+      "Non-standard entry needs 7 or more years of managerial work experience in a business context plus a portfolio of evidence."
+    ],
+    "sources": [
+      "online-mba-hull.md",
+      "business-management-masters-online.md",
+      "marketing-masters-online.md",
+      "data-science-masters-online.md"
+    ]
+  },
+  {
+    "id": "mba-minimal-work-experience",
+    "input": "i have 1 year of work experience, which mba can i apply for",
+    "messages": [
+      {
+        "role": "user",
+        "content": "i have 1 year of work experience, which mba can i apply for"
+      },
+      {
+        "role": "assistant",
+        "content": "With 1 year of work experience, MBA options are limited since most programs require at least 2 years. Let me check what might work for you."
+      }
+    ],
+    "expectedOutput": "With 1 year of work experience you don't yet meet the standard requirement for our full MBAs. The lowest bar is 2 years. The Edinburgh Napier AACSB Online MBA and the Global Hybrid MBA Saudi Arabia ask for a 2:2 honours degree plus 2 years of work experience, and the Northampton Executive MBA asks for a degree plus at least 2 years of relevant management experience. The Hull Global Online MBA needs three years of managerial experience.\n\nThe one MBA with no stated work experience requirement is the Northampton Executive MBA (Top-up), at USD 5,000 over 9 months, but it requires a 120-credit Level 7 postgraduate diploma in business or management.\n\nIf you don't have that diploma, you could wait until you reach 2 years, or look at an MSc such as the Edinburgh Napier Online Masters in Business Management, which needs a 2:2 bachelor's degree and doesn't list work experience.",
+    "facts": [
+      "With 1 year, the user does not meet the standard requirement of any full MBA; the lowest requirement is 2 years.",
+      "The Edinburgh Napier AACSB Online MBA requires a 2:2 honours degree plus 2 years of work experience.",
+      "The Hull Global Online MBA requires 3 years of managerial work experience.",
+      "The Northampton Executive MBA (Top-up) lists no work experience requirement but needs a 120-credit Level 7 postgraduate diploma in business or management."
+    ],
+    "sources": [
+      "online-mba-edinburgh-napier.md",
+      "enu-hybrid-mba-saudi-arabia.md",
+      "online-mba-hull.md",
+      "executive-mba.md",
+      "executive-mba-top-up.md",
+      "business-management-masters-online.md"
+    ]
+  }
+]
